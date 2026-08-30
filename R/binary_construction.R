@@ -6,29 +6,32 @@
 #' @param ddf Optional which indicate if the data.frame contains more than
 #' one column. Defaults to NULL, i.e., more than one.
 #'
-#' @returns
+#' @returns A `vector` or a `data.frame`.
 #' @export
 #'
 #' @examples
 binary_construction <- function(data, cutoff, ddf = TRUE) {
 
   ddf <- ddf
+  name <- 0
+  value <- 0
 
   if (ddf == TRUE) {
     data <- data |>
-      pivot_longer(cols = everything()) |>
-      mutate(value = case_when(value >= cutoff    ~ 1,
+      tidyr::pivot_longer(cols = tidyselect::everything(), names_to = "name",
+                          values_to = "value") |>
+      dplyr::mutate(value = dplyr::case_when(value >= cutoff    ~ 1,
                                .default = 0)) |>
-      group_by(name) |>
-      mutate(row = row_number()) |>
-      pivot_wider(names_from = name, values_from = value) |>
+      dplyr::group_by(name) |>
+      dplyr::mutate(row = dplyr::row_number()) |>
+      tidyr::pivot_wider(names_from = name, values_from = value) |>
       dplyr::select(-row) |>
-      unnest(cols = everything())
+      tidyr::unnest(cols = tidyselect::everything())
 
     return(data)
 
   } else{
-    Binary <- case_when(data >= cutoff  ~ 1,
+    Binary <- dplyr::case_when(data >= cutoff  ~ 1,
                         .default = 0)
 
     return(Binary)

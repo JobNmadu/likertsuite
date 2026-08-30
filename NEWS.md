@@ -1,3 +1,3 @@
-# likertsuite 0.1.0
+# likertsuite 0.0.0
 
-* Initial CRAN submission.
+* Initial package setup. 
