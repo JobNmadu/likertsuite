@@ -2,7 +2,7 @@
 % Please edit documentation in R/vector_description.R
 \name{vector_description}
 \alias{vector_description}
-\title{Title}
+\title{Description of Likert-type data}
 \usage{
 vector_description(
   data,
@@ -28,13 +28,21 @@ but must be provided if \code{nature} is not NULL.}
 \item{nat_num}{Optional indicator if data is a \verb{text or numeric}.  Defaults
 to NULL i.e. \code{numeric}. Any \code{string} indicate \code{text}.}
 
-\item{nat_fre}{Optional indicator if data already has \code{frequency} column or
-not. Defaults to NULL i.e. \verb{frequency column} is present. Any \code{string}
+\item{nat_fre}{Optional indicator if data already has \code{Freq} column or
+not. Defaults to NULL i.e. \verb{Freq column} is present. Any \code{string}
 indicate otherwise i.e., \verb{compute frequency column}.}
 }
 \value{
 A \code{data.frame}.
 }
 \description{
-Title
+Description of Likert-type data
+}
+\examples{
+vector_description(states_education, nat_num = "t")
+vector_description(states_education$state04, nat_fre = "t")
+ddf <- data.frame(table(states_education$state07))
+vector_description(ddf)
+vector_description(states_income, nature = "t", nature_cut = 10)
+vector_description(states_income$state06, nature = "t", nature_cut = 10)
 }

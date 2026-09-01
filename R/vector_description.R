@@ -1,4 +1,4 @@
-#' Title
+#' Description of Likert-type data
 #'
 #' @param data Data to be described
 #' @param dataname Optional vector "name" for the data, if not given defaults to
@@ -9,13 +9,12 @@
 #' but must be provided if `nature` is not NULL.
 #' @param nat_num Optional indicator if data is a `text or numeric`.  Defaults
 #'  to NULL i.e. `numeric`. Any `string` indicate `text`.
-#' @param nat_fre Optional indicator if data already has `frequency` column or
-#' not. Defaults to NULL i.e. `frequency column` is present. Any `string`
+#' @param nat_fre Optional indicator if data already has `Freq` column or
+#' not. Defaults to NULL i.e. `Freq column` is present. Any `string`
 #' indicate otherwise i.e., `compute frequency column`.
 #'
 #' @importFrom Dyn4cast formattedcut
 #' @importFrom dplyr mutate
-#' @importFrom tibble rownames_to_column
 #' @importFrom tidyr pivot_wider
 #' @importFrom tidyr pivot_longer
 #' @importFrom tidyselect everything
@@ -32,6 +31,12 @@
 #' @export
 #'
 #' @examples
+#' vector_description(states_education, nat_num = "t")
+#' vector_description(states_education$state04, nat_fre = "t")
+#' ddf <- data.frame(table(states_education$state07))
+#' vector_description(ddf)
+#' vector_description(states_income, nature = "t", nature_cut = 10)
+#' vector_description(states_income$state06, nature = "t", nature_cut = 10)
 vector_description <- function(data, dataname = NULL, nature = NULL,
                                nature_cut = NULL, nat_num = NULL,
                                nat_fre = FALSE) {
@@ -46,6 +51,7 @@ vector_description <- function(data, dataname = NULL, nature = NULL,
   if (is.null(nat_num)){
 
     if (is.null(dataname)){
+
       dataname <-c("Variable", "Frequency", "%")
 
     } else {
@@ -64,7 +70,7 @@ vector_description <- function(data, dataname = NULL, nature = NULL,
     }
   }
 
-  if (is.null(nat_num)) {
+  if (is.null(nat_num) & isFALSE(nat_fre)) {
 
     if (is.null(nature)){
 
@@ -81,6 +87,20 @@ vector_description <- function(data, dataname = NULL, nature = NULL,
       data <- rbind(data, total_row)
 
     } else {
+
+      if (NCOL(data) > 1) {
+
+       comv <- data |>
+         tidyr::pivot_longer(cols = tidyselect::everything(),
+                             names_to = "name",
+                             values_to = "value")
+       data <- comv$value
+
+      } else {
+
+        data <- data
+      }
+
 
       fafam <- Dyn4cast::formattedcut(data, nature_cut)
       fafam <- fafam[, c(5, 2)]
@@ -103,21 +123,22 @@ vector_description <- function(data, dataname = NULL, nature = NULL,
 
     if (!isFALSE(nat_fre)) {
 
-      ttt <- 0
-      Freq = colSums(data)
-      pepe <- round(Freq/sum(Freq) * 100, 2)
-      ttt <- data.frame(Freq = Freq, pepe = pepe)
-      names(ttt) <- c("Freq", "%")
-      ttt <- ttt |>
-        tibble::rownames_to_column(var = dataname)
+      data <- data.frame(table(data))
 
-      ttt <- ttt[order(-ttt$`%`),]
-      ttt <-  ttt |>
+      data$Percentage <- round(data$Freq / sum(data$Freq) * 100, 2)
+      names(data) <- dataname
+      data <- data[order(-data$`%`),]
+
+      data <- data |>
         dplyr::mutate(Rank = dplyr::row_number())
 
-      ttt[nrow(ttt) + 1, ] <- c("Total", sum(ttt$Freq), sum(ttt$`%`), " ")
+      colnames(data)[1] <- as.character(colnames(data)[1])
 
-      data <- ttt
+      total_row <- data.frame("Total", sum(data$Frequency),
+                              sum(data$`%`), " ")
+      names(total_row) <- c(dataname, "Rank")
+      data <- rbind(data, total_row)
+
 
     } else {
 
@@ -126,7 +147,7 @@ vector_description <- function(data, dataname = NULL, nature = NULL,
       ttt <- data.frame(data |>
                           dplyr::summarise(dplyr::across(tidyselect::everything(), ~ list(table(.)))) |>
                           tidyr::pivot_longer(tidyselect::everything(), names_to = dataname,
-                                       values_to = "Frequencies") |>
+                                              values_to = "Frequencies") |>
                           tidyr::unnest_wider(col = c(Frequencies)))
       ttt[is.na(ttt)] <- 0
 

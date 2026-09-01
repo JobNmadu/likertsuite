@@ -17,3 +17,10 @@ A \code{vector}.
 \description{
 Convert data frame of binary data to indices
 }
+\examples{
+Likert <- c("Tertiary", "Secondary", "Primary", "Adult/In service",
+"Vocational/Skills acquisition", "Qur'anic", "None")
+Score <- c(5, 4, 3, 2, 2, 2, 0)
+biny <- likert_conversion(states_education, Likert, 7, Score, "t")
+weight_construction(biny, 3)
+}

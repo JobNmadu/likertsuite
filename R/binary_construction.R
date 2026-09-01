@@ -4,12 +4,19 @@
 #' @param cutoff The cut off score for the conversion. #' Typically should be
 #'  around the median likert score.
 #' @param ddf Optional which indicate if the data.frame contains more than
-#' one column. Defaults to NULL, i.e., more than one.
+#' one column. Defaults to TRUE, i.e., more than one.
 #'
 #' @returns A `vector` or a `data.frame`.
 #' @export
 #'
 #' @examples
+#' Likert <- c("Tertiary", "Secondary", "Primary", "Adult/In service",
+#' "Vocational/Skills acquisition", "Qur'anic", "None")
+#' Score <- c(5, 4, 3, 2, 2, 2, 0)
+#' biny <- likert_conversion(states_education, Likert, 7, Score, "t")
+#' binary_construction(biny, 3, ddf = TRUE)
+#' binary_construction(biny$state06, 3, ddf = FALSE)
+#'
 binary_construction <- function(data, cutoff, ddf = TRUE) {
 
   ddf <- ddf
@@ -30,7 +37,7 @@ binary_construction <- function(data, cutoff, ddf = TRUE) {
 
     return(data)
 
-  } else{
+  } else {
     Binary <- dplyr::case_when(data >= cutoff  ~ 1,
                         .default = 0)
 
