@@ -1,4 +1,4 @@
-#' Convert data frame of binary data to indices
+#' Convert binary data to indices
 #'
 #' @param data `data.frame` of binary data. Ideally, the `data.frame` should
 #'  contain __multiple columns__.
@@ -13,8 +13,8 @@
 #' Score <- c(5, 4, 3, 2, 2, 2, 0)
 #' biny <- likert_conversion(states_education, Likert, 7, Score, "t")
 #' biny <- binary_construction(biny, 3, ddf = TRUE)
-#' weight_construction(biny, 8)
-#' weight_construction(biny$state08, 2)
+#' weight_construction(biny, 12)
+#' weight_construction(biny$state08, 4)
 weight_construction <- function(data, Factor) {
 
   Factor <- Factor
@@ -34,7 +34,8 @@ weight_construction <- function(data, Factor) {
       dplyr::select(-row) |>
       tidyr::unnest(cols = tidyselect::everything())
 
-    data$Index <- rowSums(data)
+    Index <- rowSums(data)
+    data <- list(data, Index)
 
   } else {
 
