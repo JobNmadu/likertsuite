@@ -14,7 +14,7 @@
 #' biny <- likert_conversion(states_education, Likert, 7, Score, "t")
 #' biny <- binary_construction(biny, 3, ddf = TRUE)
 #' weight_construction(biny, 8)
-#' weight_construction(biny$state08, 1)
+#' weight_construction(biny$state08, 2)
 weight_construction <- function(data, Factor) {
 
   Factor <- Factor
