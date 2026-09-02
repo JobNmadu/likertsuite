@@ -25,5 +25,5 @@ Score <- c(5, 4, 3, 2, 2, 2, 0)
 biny <- likert_conversion(states_education, Likert, 7, Score, "t")
 biny <- binary_construction(biny, 3, ddf = TRUE)
 weight_construction(biny, 8)
-weight_construction(biny$state08, 1)
+weight_construction(biny$state08, 2)
 }
