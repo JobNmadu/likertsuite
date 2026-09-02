@@ -1,9 +1,10 @@
 #' Convert data frame of binary data to indices
 #'
-#' @param data `data.frame` of binary data. Must contain more than one column.
+#' @param data `data.frame` of binary data. Ideally, the `data.frame` should
+#'  contain __multiple columns__.
 #' @param Factor The `weight` which is a numeric vector.
 #'
-#' @returns A `vector`.
+#' @returns A `vector` or `data.frame`.
 #' @export
 #'
 #' @examples
@@ -11,25 +12,35 @@
 #' "Vocational/Skills acquisition", "Qur'anic", "None")
 #' Score <- c(5, 4, 3, 2, 2, 2, 0)
 #' biny <- likert_conversion(states_education, Likert, 7, Score, "t")
-#' weight_construction(biny, 3)
+#' biny <- binary_construction(biny, 3, ddf = TRUE)
+#' weight_construction(biny, 8)
+#' weight_construction(biny$state08, 1)
 weight_construction <- function(data, Factor) {
 
   Factor <- Factor
   name <- 0
   value <- 0
 
-  data <- data |>
-    tidyr::pivot_longer(cols = tidyselect::everything(), names_to = "name",
-                        values_to = "value") |>
-    dplyr::mutate(value = dplyr::case_when(value == 1 ~ 1/Factor,
-                             .default   = 0)) |>
-    dplyr::group_by(name) |>
-    dplyr::mutate(row = dplyr::row_number()) |>
-    tidyr::pivot_wider(names_from = name, values_from = value) |>
-    dplyr::select(-row) |>
-    tidyr::unnest(cols = tidyselect::everything())
+  if (NCOL(data) > 1) {
 
-  data$Index <- rowSums(data)
+    data <- data |>
+      tidyr::pivot_longer(cols = tidyselect::everything(), names_to = "name",
+                          values_to = "value") |>
+      dplyr::mutate(value = dplyr::case_when(value == 1 ~ 1/Factor,
+                                             .default   = 0)) |>
+      dplyr::group_by(name) |>
+      dplyr::mutate(row = dplyr::row_number()) |>
+      tidyr::pivot_wider(names_from = name, values_from = value) |>
+      dplyr::select(-row) |>
+      tidyr::unnest(cols = tidyselect::everything())
+
+    data$Index <- rowSums(data)
+
+  } else {
+
+    data <- ifelse(data == 1, 1/Factor, 0)
+
+  }
 
   return(data)
 }

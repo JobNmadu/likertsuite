@@ -19,8 +19,8 @@ vector_description(
 \item{dataname}{Optional vector "name" for the data, if not given defaults to
 \strong{Variable}.}
 
-\item{nature}{Optional indicator if data is a \verb{numeric character or numeric}.
-Defaults to NULL i.e. \code{numeric}. Any \code{string} indicate \verb{numeric character}.}
+\item{nature}{Optional indicator if data is a \verb{discrete or continuous}.
+Defaults to NULL i.e. \code{discrete}. Any \code{string} indicate \code{continuous}.}
 
 \item{nature_cut}{Number of \verb{frequency class} required. Defaults to NULL
 but must be provided if \code{nature} is not NULL.}

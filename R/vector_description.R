@@ -3,8 +3,8 @@
 #' @param data Data to be described
 #' @param dataname Optional vector "name" for the data, if not given defaults to
 #' __Variable__.
-#' @param nature Optional indicator if data is a `numeric character or numeric`.
-#' Defaults to NULL i.e. `numeric`. Any `string` indicate `numeric character`.
+#' @param nature Optional indicator if data is a `discrete or continuous`.
+#' Defaults to NULL i.e. `discrete`. Any `string` indicate `continuous`.
 #' @param nature_cut Number of `frequency class` required. Defaults to NULL
 #' but must be provided if `nature` is not NULL.
 #' @param nat_num Optional indicator if data is a `text or numeric`.  Defaults

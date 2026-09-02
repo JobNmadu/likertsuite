@@ -7,12 +7,13 @@
 weight_construction(data, Factor)
 }
 \arguments{
-\item{data}{\code{data.frame} of binary data. Must contain more than one column.}
+\item{data}{\code{data.frame} of binary data. Ideally, the \code{data.frame} should
+contain \strong{multiple columns}.}
 
 \item{Factor}{The \code{weight} which is a numeric vector.}
 }
 \value{
-A \code{vector}.
+A \code{vector} or \code{data.frame}.
 }
 \description{
 Convert data frame of binary data to indices
@@ -22,5 +23,7 @@ Likert <- c("Tertiary", "Secondary", "Primary", "Adult/In service",
 "Vocational/Skills acquisition", "Qur'anic", "None")
 Score <- c(5, 4, 3, 2, 2, 2, 0)
 biny <- likert_conversion(states_education, Likert, 7, Score, "t")
-weight_construction(biny, 3)
+biny <- binary_construction(biny, 3, ddf = TRUE)
+weight_construction(biny, 8)
+weight_construction(biny$state08, 1)
 }
