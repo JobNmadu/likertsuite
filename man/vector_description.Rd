@@ -45,4 +45,10 @@ ddf <- data.frame(table(states_education$state07))
 vector_description(ddf)
 vector_description(states_income, nature = "t", nature_cut = 10)
 vector_description(states_income$state06, nature = "t", nature_cut = 10)
+Likert <- c("Tertiary", "Secondary", "Primary", "Adult/In service",
+"Vocational/Skills acquisition", "Qur'anic", "None")
+Score <- c(5, 4, 3, 2, 2, 2, 0)
+biny <- likert_conversion(states_education, Likert, 7, Score, "t")
+biny <- binary_construction(biny, 3, ddf = TRUE)
+vector_description(biny, nat_fre = "t")
 }

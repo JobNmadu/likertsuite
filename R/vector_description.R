@@ -26,6 +26,7 @@
 #' @importFrom dplyr case_when
 #' @importFrom dplyr select
 #' @importFrom dplyr group_by
+#' @importFrom tibble rownames_to_column
 #'
 #' @returns A `data.frame`.
 #' @export
@@ -37,6 +38,12 @@
 #' vector_description(ddf)
 #' vector_description(states_income, nature = "t", nature_cut = 10)
 #' vector_description(states_income$state06, nature = "t", nature_cut = 10)
+#' Likert <- c("Tertiary", "Secondary", "Primary", "Adult/In service",
+#' "Vocational/Skills acquisition", "Qur'anic", "None")
+#' Score <- c(5, 4, 3, 2, 2, 2, 0)
+#' biny <- likert_conversion(states_education, Likert, 7, Score, "t")
+#' biny <- binary_construction(biny, 3, ddf = TRUE)
+#' vector_description(biny, nat_fre = "t")
 vector_description <- function(data, dataname = NULL, nature = NULL,
                                nature_cut = NULL, nat_num = NULL,
                                nat_fre = FALSE) {
@@ -48,7 +55,7 @@ vector_description <- function(data, dataname = NULL, nature = NULL,
   nat_fre <- nat_fre
   Frequencies <- 0
 
-  if (is.null(nat_num)){
+  if (is.null(nat_num)& isFALSE(nat_fre)){
 
     if (is.null(dataname)){
 
@@ -62,7 +69,13 @@ vector_description <- function(data, dataname = NULL, nature = NULL,
 
     if (is.null(dataname)){
 
-      dataname <- "Variable"
+      if (NCOL(data) == 1) {
+
+        dataname <-c("Variable", "Frequency", "%")
+      } else {
+
+        dataname <- "Variable"
+      }
 
     } else {
 
@@ -123,32 +136,49 @@ vector_description <- function(data, dataname = NULL, nature = NULL,
 
     if (!isFALSE(nat_fre)) {
 
-      data <- data.frame(table(data))
+      if (NCOL(data) == 1) {
 
-      data$Percentage <- round(data$Freq / sum(data$Freq) * 100, 2)
-      names(data) <- dataname
-      data <- data[order(-data$`%`),]
+        data <- data.frame(table(data))
 
-      data <- data |>
-        dplyr::mutate(Rank = dplyr::row_number())
+        data$Percentage <- round(data$Freq / sum(data$Freq) * 100, 2)
+        names(data) <- dataname
+        data <- data[order(-data$`%`),]
 
-      colnames(data)[1] <- as.character(colnames(data)[1])
+        data <- data |>
+          dplyr::mutate(Rank = dplyr::row_number())
 
-      total_row <- data.frame("Total", sum(data$Frequency),
-                              sum(data$`%`), " ")
-      names(total_row) <- c(dataname, "Rank")
-      data <- rbind(data, total_row)
+        colnames(data)[1] <- as.character(colnames(data)[1])
 
+        total_row <- data.frame("Total", sum(data$Frequency),
+                                sum(data$`%`), " ")
+        names(total_row) <- c(dataname, "Rank")
+        data <- rbind(data, total_row)
 
+      } else {
+
+        ttt <-   data.frame(Freq = colSums(data)) |>
+          tibble::rownames_to_column(var = dataname)
+
+        ttt$`%` <- round(ttt$Freq/sum(ttt$Freq) * 100, 2)
+        ttt <- ttt[order(-ttt$`%`),]
+        ttt <-  ttt |>
+          dplyr::mutate(Rank = dplyr::row_number())
+        ttt[nrow(ttt) + 1, ] <- c("Total", sum(ttt$Freq), sum(ttt$`%`), " ")
+
+        data <- ttt
+      }
     } else {
 
       ttt <- 0
 
-      ttt <- data.frame(data |>
-                          dplyr::summarise(dplyr::across(tidyselect::everything(), ~ list(table(.)))) |>
-                          tidyr::pivot_longer(tidyselect::everything(), names_to = dataname,
-                                              values_to = "Frequencies") |>
-                          tidyr::unnest_wider(col = c(Frequencies)))
+      ttt <-
+        data.frame(data |>
+                     dplyr::summarise(dplyr::across(tidyselect::everything(),
+                                                    ~ list(table(.)))) |>
+                     tidyr::pivot_longer(tidyselect::everything(),
+                                         names_to = dataname,
+                                         values_to = "Frequencies") |>
+                     tidyr::unnest_wider(col = c(Frequencies)))
       ttt[is.na(ttt)] <- 0
 
       per_row <- c("%", round((colSums(ttt[, -1])/
