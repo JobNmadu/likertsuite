@@ -35,7 +35,7 @@ likert_construction <- function(data, Likerts, Sign = NULL, Break = NULL,
   Break <- Break
   Scale <- 0
   name <- 0
-  value <- 0
+  Score <- 0
   data1 <- 0
 
   if (df1 == "one" & is.null(Sign)) {
@@ -44,14 +44,14 @@ likert_construction <- function(data, Likerts, Sign = NULL, Break = NULL,
 
   } else if (df1 == "one" & !is.null(Sign)) {
 
-    value <- data.frame(value =  data)
+    Score <- data.frame(Score =  data)
 
     } else {
       data1 <- data |>
         tidyr::pivot_longer(cols = tidyselect::everything(),
                             names_to = "name",
-                            values_to = "value")
-      value <- data.frame(value = data1$value)
+                            values_to = "Score")
+      Score <- data.frame(Score = data1$Score)
   }
 
   if (is.null(Sign)) {
@@ -79,7 +79,7 @@ likert_construction <- function(data, Likerts, Sign = NULL, Break = NULL,
                                                  value == 1 ~ Likerts[9])
 
         df7 <- data.frame(data1$name, df6)
-        names(df7) <- c("name", "value")
+        names(df7) <- c("name", "Score")
       }
     } else if (Level == 7) {
       if (df1 == "one") {
@@ -101,7 +101,7 @@ likert_construction <- function(data, Likerts, Sign = NULL, Break = NULL,
                                                  value == 1 ~ Likerts[7])
 
         df7 <- data.frame(data1$name, df6)
-        names(df7) <- c("name", "value")
+        names(df7) <- c("name", "Score")
       }
     } else if (Level == 3) {
       if (df1 == "one") {
@@ -115,7 +115,7 @@ likert_construction <- function(data, Likerts, Sign = NULL, Break = NULL,
                                                  value == 1 ~ Likerts[3])
 
         df7 <- data.frame(data1$name, df6)
-        names(df7) <- c("name", "value")
+        names(df7) <- c("name", "Score")
       }
     } else if (Level == 2) {
       if (df1 == "one") {
@@ -127,7 +127,7 @@ likert_construction <- function(data, Likerts, Sign = NULL, Break = NULL,
                                                  value == 1 ~ Likerts[2])
 
         df7 <- data.frame(data1$name, df6)
-        names(df7) <- c("name", "value")
+        names(df7) <- c("name", "Score")
       }
     } else{
       if (df1 == "one") {
@@ -145,31 +145,26 @@ likert_construction <- function(data, Likerts, Sign = NULL, Break = NULL,
                                                  value == 1 ~ Likerts[5])
 
         df7 <- data.frame(data1$name, df6)
-        names(df7) <- c("name", "value")
+        names(df7) <- c("name", "Score")
       }
     }
   } else {
 
     # Initialise the objects
-    Scale <- rep(NA_character_, NROW(value))
-    Likerty <- rep(NA_character_, NROW(value))
-    nnb <- length(Break)
+    Scale <- rep(NA_character_, NROW(Score))
+    Likerty <- rep(NA_character_, NROW(Score))
 
     # Evalute the items
-    for (j in 1:NROW(value)) {
-      for (i in 1:length(Break)) {
-        if (value$value[j] <= Break[i]) {
+    # matching index
+    idx <- findInterval(Score$Score, Break, left.open = TRUE) + 1
 
-          Scale[j] <- paste0(value$value[j], " ", Sign[i], " ", Break[i])
-          Likerty[j] <- Likerts[i]
+    # Values that exceed the largest upper break
+    idx[idx > length(Break)] <- length(Break)
 
-          break
-        }
-      }
-    }
-
-    # Remove NAs
-    Likerty[is.na(Likerty)] <- Likerts[nnb]
+    # vectorized assignments
+    Scale <- paste0(Score$Score, " ", Sign[idx], " ", Break[idx])
+    Likerty <- Likerts[idx]
+}
 
     if (df1 == "one" & is.null(Sign)) {
 
@@ -177,7 +172,7 @@ likert_construction <- function(data, Likerts, Sign = NULL, Break = NULL,
 
     } else if (df1 == "one" & !is.null(Sign)) {
 
-      df5 <- data.frame(value, Likerty)
+      df5 <- data.frame(Score, Likerty)
 
     } else {
 
@@ -191,7 +186,6 @@ likert_construction <- function(data, Likerts, Sign = NULL, Break = NULL,
         dplyr::select(-row) |>
         tidyr::unnest(cols = tidyselect::everything())
     }
-  }
 
   if (df1 == "one") {
 
