@@ -26,7 +26,6 @@
 #' @importFrom dplyr case_when
 #' @importFrom dplyr select
 #' @importFrom dplyr group_by
-#' @importFrom tibble rownames_to_column
 #'
 #' @returns A `data.frame`.
 #' @export
@@ -159,8 +158,9 @@ vector_description <- function(data, dataname = NULL, nature = NULL,
 
       } else {
 
-        ttt <- data.frame(Freq = colSums(data)) |>
-          tibble::rownames_to_column(var = dataname)
+        ttt <- data.frame(names(data), Freq = colSums(data),
+                          row.names = NULL)
+        colnames(ttt)[1] <- dataname
 
         ttt$`%` <- round(ttt$Freq / sum(ttt$Freq) * 100, 2)
         ttt <- ttt[order(-ttt$`%`), ]

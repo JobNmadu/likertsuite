@@ -29,7 +29,6 @@ Depends: R(>= 4.1)
 Imports:
    Dyn4cast,
    dplyr,
-   tibble,
    tidyr,
    tidyselect
 Suggests: 
