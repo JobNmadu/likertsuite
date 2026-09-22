@@ -131,7 +131,7 @@ vector_description <- function(data, dataname = NULL, nature = NULL,
 
         Mean <- round(mean(data, na.rm = TRUE), 0)
 
-        fafam[nrow(fafam) + 1, ] <- list("Mean", NA, NA, Mean)
+        fafam[nrow(fafam) + 1, ] <- c("Mean", " ", " ", Mean)
 
         data <- fafam
 
@@ -167,7 +167,7 @@ vector_description <- function(data, dataname = NULL, nature = NULL,
         ttt <- ttt |>
           dplyr::mutate(Rank = dplyr::row_number())
 
-        ttt[nrow(ttt) + 1, ] <- list("Total", sum(ttt$Freq), sum(ttt$`%`), " ")
+        ttt[nrow(ttt) + 1, ] <- c("Total", sum(ttt$Freq), sum(ttt$`%`), " ")
 
         data <- ttt
 

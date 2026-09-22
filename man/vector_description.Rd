@@ -19,18 +19,18 @@ vector_description(
 \item{dataname}{Optional vector "name" for the data, if not given defaults to
 \strong{Variable}.}
 
-\item{nature}{Optional indicator if data is a \verb{discrete or continuous}.
+\item{nature}{Optional indicator if data is \verb{discrete or continuous}.
 Defaults to NULL i.e. \code{discrete}. Any \code{string} indicate \code{continuous}.}
 
 \item{nature_cut}{Number of \verb{frequency class} required. Defaults to NULL
 but must be provided if \code{nature} is not NULL.}
 
-\item{nat_num}{Optional indicator if data is a \verb{text or numeric}.  Defaults
+\item{nat_num}{Optional indicator if data is \verb{text or numeric}.  Defaults
 to NULL i.e. \code{numeric}. Any \code{string} indicate \code{text}.}
 
-\item{nat_fre}{Optional indicator if data already has \code{Freq} column or
-not. Defaults to NULL i.e. \verb{Freq column} is present. Any \code{string}
-indicate otherwise i.e., \verb{compute frequency column}.}
+\item{nat_fre}{Optional indicator if data already has \code{Freq} column.
+Defaults to NULL i.e. \verb{Freq column} is present. Any \code{string}
+indicate otherwise, i.e., \verb{compute frequency column}.}
 }
 \value{
 A \code{data.frame}.
