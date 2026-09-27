@@ -1,4 +1,4 @@
-#' Description of Likert-type data
+#' Description or distribution of Likert-type data
 #'
 #' @param data Data to be described
 #' @param dataname Optional vector "name" for the data, if not given defaults to
@@ -130,7 +130,8 @@ vector_description <- function(data, dataname = NULL, nature = NULL,
         fafam[is.na(fafam)] <- 0
 
         Mean <- round(mean(data, na.rm = TRUE), 0)
-
+        fafam[nrow(fafam) + 1, ] <-
+          c("Total", sum(fafam$Frequency), sum(fafam$`%`), " ")
         fafam[nrow(fafam) + 1, ] <- c("Mean", " ", " ", Mean)
 
         data <- fafam

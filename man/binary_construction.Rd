@@ -2,7 +2,7 @@
 % Please edit documentation in R/binary_construction.R
 \name{binary_construction}
 \alias{binary_construction}
-\title{Convert likert scores to binary data}
+\title{Convert Likert scores to binary variable}
 \usage{
 binary_construction(data, cutoff, ddf = TRUE)
 }
@@ -19,7 +19,7 @@ one column. Defaults to TRUE, i.e., more than one.}
 A \code{vector} or a \code{data.frame}.
 }
 \description{
-Convert likert scores to binary data
+Convert Likert scores to binary variable
 }
 \examples{
 Likert <- c("Tertiary", "Secondary", "Primary", "Adult/In service",

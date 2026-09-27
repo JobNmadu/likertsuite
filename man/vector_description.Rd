@@ -2,7 +2,7 @@
 % Please edit documentation in R/vector_description.R
 \name{vector_description}
 \alias{vector_description}
-\title{Description of Likert-type data}
+\title{Description or distribution of Likert-type data}
 \usage{
 vector_description(
   data,
@@ -36,7 +36,7 @@ indicate otherwise, i.e., \verb{compute frequency column}.}
 A \code{data.frame}.
 }
 \description{
-Description of Likert-type data
+Description or distribution of Likert-type data
 }
 \examples{
 vector_description(states_education, nat_num = "t")

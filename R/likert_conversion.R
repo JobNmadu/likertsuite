@@ -1,4 +1,4 @@
-#' Convert likert items to scores
+#' Convert Likert text items to scores
 #'
 #' @param data data.frame of likert items to be converted to scores
 #' @param Likert A vector of likert items.

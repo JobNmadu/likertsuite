@@ -2,7 +2,7 @@
 % Please edit documentation in R/weight_construction.R
 \name{weight_construction}
 \alias{weight_construction}
-\title{Convert binary data to indices}
+\title{Convert Likert-type data to indices}
 \usage{
 weight_construction(data, Factor)
 }
@@ -16,7 +16,7 @@ contain \strong{multiple columns}.}
 A \code{vector} or \code{data.frame}.
 }
 \description{
-Convert binary data to indices
+Convert Likert-type data to indices
 }
 \examples{
 Likert <- c("Tertiary", "Secondary", "Primary", "Adult/In service",

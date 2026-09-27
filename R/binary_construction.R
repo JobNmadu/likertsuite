@@ -1,4 +1,4 @@
-#' Convert likert scores to binary data
+#' Convert Likert scores to binary variable
 #'
 #' @param data The `data.frame` containing likert scores
 #' @param cutoff The cut off score for the conversion. #' Typically should be

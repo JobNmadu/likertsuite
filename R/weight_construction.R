@@ -1,4 +1,4 @@
-#' Convert binary data to indices
+#' Convert Likert-type data to indices
 #'
 #' @param data `data.frame` of binary data. Ideally, the `data.frame` should
 #'  contain __multiple columns__.

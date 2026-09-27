@@ -2,7 +2,7 @@
 % Please edit documentation in R/likert_conversion.R
 \name{likert_conversion}
 \alias{likert_conversion}
-\title{Convert likert items to scores}
+\title{Convert Likert text items to scores}
 \usage{
 likert_conversion(data, Likert, number = 5, Score = NULL, ddk = TRUE)
 }
@@ -25,7 +25,7 @@ Defaults to TRUE, i.e., one column.}
 A \code{vector} or a \code{data.frame}.
 }
 \description{
-Convert likert items to scores
+Convert Likert text items to scores
 }
 \examples{
 Likert <- c("Tertiary", "Secondary", "Primary", "Adult/In service",
