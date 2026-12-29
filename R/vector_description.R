@@ -10,7 +10,7 @@
 #' @param nat_num Optional indicator if data is `text or numeric`.  Defaults
 #'  to NULL i.e. `numeric`. Any `string` indicate `text`.
 #' @param nat_fre Optional indicator if data already has `Freq` column.
-#'  Defaults to NULL i.e. `Freq column` is present. Any `string`
+#'  Defaults to NULL i.e. `Freq` column is present. Any `string`
 #' indicate otherwise, i.e., `compute frequency column`.
 #'
 #' @importFrom Dyn4cast formattedcut

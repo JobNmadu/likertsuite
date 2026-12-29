@@ -1,0 +1,24 @@
+url: https://jobnmadu.github.io/likertsuite/
+template:
+  bootstrap: 5
+  light-switch: true
+  math-rendering: mathjax
+  bslib:
+    primary: "gold"
+    secondary: "forestgreen"
+
+reference:
+  - title: "Functions"
+    desc: "Main functions available in Dyn4cast"
+    contents:
+     - binary_construction
+     - likert_construction
+     - likert_conversion
+     - vector_description
+     - weight_construction
+
+ - title: "Datasets"
+   desc: "Data included in the package"
+   contents:
+     - states_education
+     - states_income
