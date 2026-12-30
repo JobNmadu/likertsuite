@@ -12,7 +12,7 @@
 #'
 #' @returns A `vector` or a `data.frame`.
 #'
-#' @export
+#' @export likert_conversion
 #'
 #' @examples
 #' Likert <- c("Tertiary", "Secondary", "Primary", "Adult/In service",

@@ -28,7 +28,7 @@
 #' @importFrom dplyr group_by
 #'
 #' @returns A `data.frame`.
-#' @export
+#' @export vector_description
 #'
 #' @examples
 #' vector_description(states_education, nat_num = "t")

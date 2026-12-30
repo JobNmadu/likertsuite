@@ -1,0 +1,12 @@
+bibentry(
+  bibtype = "Manual",
+  textVersion = "Nmadu, J. (2026). likertsuite: Likert Data Construction, Conversion, Description and Management. R Package, https://github.com/JobNmadu/likertsuite",
+  header = "To cite likertsuite in publications, please use",
+  author = "Job Nmadu",
+  title = "likertsuite: Likert Data Construction, Conversion, Description and Management",
+  note = "R package",
+  publisher = "GitHub",
+  year = "2026",
+  doi = " ",
+  url = "https://jobnmadu.github.io/likertsuite/",
+)

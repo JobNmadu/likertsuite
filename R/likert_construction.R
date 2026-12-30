@@ -12,7 +12,7 @@
 #' Defaults to __one column__,otherwise __many__ .
 #'
 #' @returns A `vector` or a `data.frame`.
-#' @export
+#' @export likert_construction
 #'
 #' @examples
 #' Break <- c(55900, 111000, 167000, 222000, 278000, 333000, 389000,

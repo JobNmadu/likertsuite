@@ -5,7 +5,7 @@
 #' @param Factor The `weight` which is a numeric vector.
 #'
 #' @returns A `vector` or `data.frame`.
-#' @export
+#' @export weight_construction
 #'
 #' @examples
 #' Likert <- c("Tertiary", "Secondary", "Primary", "Adult/In service",

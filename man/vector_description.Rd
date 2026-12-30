@@ -29,7 +29,7 @@ but must be provided if \code{nature} is not NULL.}
 to NULL i.e. \code{numeric}. Any \code{string} indicate \code{text}.}
 
 \item{nat_fre}{Optional indicator if data already has \code{Freq} column.
-Defaults to NULL i.e. \verb{Freq column} is present. Any \code{string}
+Defaults to NULL i.e. \code{Freq} column is present. Any \code{string}
 indicate otherwise, i.e., \verb{compute frequency column}.}
 }
 \value{

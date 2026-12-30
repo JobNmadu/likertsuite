@@ -7,7 +7,7 @@
 #' one column. Defaults to TRUE, i.e., more than one.
 #'
 #' @returns A `vector` or a `data.frame`.
-#' @export
+#' @export binary_construction
 #'
 #' @examples
 #' Likert <- c("Tertiary", "Secondary", "Primary", "Adult/In service",

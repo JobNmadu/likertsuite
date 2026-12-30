@@ -1,7 +1,7 @@
 Package: likertsuite
 Type: Package
-Title: Likert Data Items Conversion, Construction and Management
-Version: 0.0.0
+Title: Likert Data Construction, Conversion, Description and Management
+Version: 1.0.0
 Date: 2026-09-01
 Authors@R: c(
     person(given = "Job",
@@ -37,7 +37,7 @@ Suggests:
     testthat (>= 3.0.0)
 VignetteBuilder: knitr, rmarkdown
 Config/testthat/edition: 3
-Config/roxygen2/version: 8.1.0
+Config/roxygen2/version: 8.1.2
 URL: https://github.com/JobNmadu/likertsuite, https://jobnmadu.github.io/software.html, https://jobnmadu.r-universe.dev/likertsuite
 BugReports: https://github.com/JobNmadu/likertsuite/issues
 Language: en-US
