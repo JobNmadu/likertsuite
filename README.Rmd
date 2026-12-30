@@ -21,7 +21,6 @@ knitr::opts_chunk$set(
 ```{r echo = FALSE, eval = FALSE}
 # get package versions
 library(likertsuite)
-cran_version <- available.packages(repos = "https://cloud.r-project.org")["likertsuite", "Version"]
 dev_version <- getNamespaceVersion("likertsuite")
 ```
 
@@ -58,7 +57,7 @@ The __likertsuite__ package is A toolkit designed for researchers and analysts t
 
 ## Installation
 
-The released version of _likertsuite_ can be installed from [CRAN](https://CRAN.R-project.org/package=likertsuite/index.html). The canonical form for  [CRAN](https://CRAN.R-project.org/package=likertsuite/index.html) is:
+When released, the version of _likertsuite_ can be installed from *CRAN*. The canonical form for  *CRAN* is:
 
 ```
 install.packages("likertsuite")
@@ -89,6 +88,8 @@ At present, the package exports the following functions:
 
 4. `vector_description` Gives you a quick, honest look at your data vectors. It goes beyond standard R summaries to show you missing data percentages, unique value counts, and basic distributions.
 
+4. `weight_construction` Calculates and applies survey weights. It ensures your sample actually represents the population you are studying by correcting for over- or under-sampling.
+
 ## Citation
 
 The citation information for this package can be obtained easily when you run `citation("likertsuite")` in your `R` console.
@@ -110,6 +111,7 @@ install.packages(c("testthat", "knitr", "rmarkdown"))
 Note that a *warning* (not _error_) is thrown up while estimating the RMSE for the `Ensembled with equal weight` model. It was thoroughly investigated and causes no harm. Efforts are still on to silence the warning, which I will soon. The warning is one of such issues that is general to R. If you set your _chunk option_ to `warning = FALSE` you will not notice the warning.  
 
 ## Other suggestions?
+
 The package is still very much in progress as such feedback, particularly at this developmental stage, would be greatly welcome and appreciated. Please fork your feedback at GitHub.
 
 ## Bibliography
