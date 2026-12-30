@@ -8,7 +8,7 @@
 ## Citation
 
 Source:
-[`inst/CITATION`](https://github.com/JobNmadu/likertsuite/blob/main/inst/CITATION)
+[`inst/CITATION`](https://github.com/JobNmadu/likertsuite/blob/v0.1.0.0/inst/CITATION)
 
 Nmadu, J. (2026). likertsuite: Likert Data Construction, Conversion,
 Description and Management. R Package,
