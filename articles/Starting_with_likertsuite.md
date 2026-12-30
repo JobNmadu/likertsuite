@@ -1,26 +1,77 @@
 # Starting_with_likertsuite
 
+## Installation
+
+`likertsuite` is on development but very functional and stable and is
+actively being watched for any issue.
+
+[![R-CMD-check](https://github.com/JobNmadu/likertsuite/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/JobNmadu/likertsuite/actions/workflows/R-CMD-check.yaml)
+[![registry status
+badge](https://jobnmadu.r-universe.dev/badges/:registry)](https://jobnmadu.r-universe.dev/)
+[![name status
+badge](https://jobnmadu.r-universe.dev/badges/:name)](https://jobnmadu.r-universe.dev/)
+[![GitHub release (latest by
+date)](https://img.shields.io/github/v/release/JobNmadu/likertsuite?color=green)](https://github.com/JobNmadu/likertsuite/releases/)
+[![codecov](https://codecov.io/gh/JobNmadu/likertsuite/graph/badge.svg?token=RYV9KWHBN5)](https://app.codecov.io/gh/JobNmadu/likertsuite)
+[![lifecycle:
+stable](https://img.shields.io/badge/lifecycle-stable-brightgreen.svg)](https://lifecycle.r-lib.org/articles/stages.html#stable)
+[![Project Status:
+Active](https://www.repostatus.org/badges/latest/active.svg)](https://www.repostatus.org/#active)
+[![downloads](https://cranlogs.r-pkg.org/badges/grand-total/likertsuite)](https://r-pkg.org/pkg/likertsuite)
+
+When released, the version of *likertsuite* can be installed from
+*CRAN*. The canonical form for *CRAN* is:
+
+    install.packages("likertsuite")
+
+To install the development version of `likertsuite` from
+[GitHub](https://github.com/JobNmadu/likertsuite), use the following
+canonical form:
+
 ``` r
 
-library(likertsuite)
+
+# install.packages("devtools")
+pak::pak("JobNmadu/likertsuite")
 ```
 
-• binary_construction: Converts categorical or text responses into dummy
-variables (0 or 1). It is perfect for handling “yes/no” questions or
-creating indicators for specific check-box selections.
+The development version can also be installed through
+[r-universe](https://jobnmadu.r-universe.dev/likertsuite). Use the form:
 
-• likert_construction: Group individual survey items together to build
-clean Likert-scale questions. It handles the initial setup and
-formatting so your rating scales look uniform.
+``` r
 
-• likert_conversion: Converts Likert text labels (like “Strongly Agree”)
-into numeric scores (like 5), or vice versa. It removes the pain of
-writing endless nested ifelse() statements.
 
-• vector_description: Gives you a quick, honest look at your data
-vectors. It goes beyond standard R summaries to show you missing data
-percentages, unique value counts, and basic distributions.
+install.packages("likertsuite", repos = c("https://jobnmadu.r-universe.dev", "https://cloud.r-project.org"))
+```
 
-• weight_construction: Calculates and applies survey weights. It ensures
-your sample actually represents the population you are studying by
-correcting for over- or under-sampling.
+## Suggested packages
+
+Suggested packages may need to be installed if not already installed on
+your machine. Some of the packages are listed below:
+
+``` r
+
+install.packages(c("testthat", "knitr", "rmarkdown", "tidyverse"))
+```
+
+## Citation
+
+The citation information for this package can be obtained easily when
+you run `citation("likertsuite")` in your `R` console.
+
+    To cite likertsuite in publications, please use
+
+      Nmadu, J. (2026). likertsuite: Likert Data Construction, Conversion,
+      Description and Management. R Package,
+      https://github.com/JobNmadu/likertsuite
+
+    A BibTeX entry for LaTeX users is
+
+      @Manual{,
+        author = {Job Nmadu},
+        title = {likertsuite: Likert Data Construction, Conversion, Description and Management},
+        note = {R package},
+        publisher = {GitHub},
+        year = {2026},
+        url = {https://jobnmadu.github.io/likertsuite/},
+      }

@@ -11,10 +11,8 @@ further statistical modeling.
 
 ## Installation
 
-The released version of *likertsuite* can be installed from
-[CRAN](https://CRAN.R-project.org/package=likertsuite/index.html). The
-canonical form for
-[CRAN](https://CRAN.R-project.org/package=likertsuite/index.html) is:
+When released, the version of *likertsuite* can be installed from
+*CRAN*. The canonical form for *CRAN* is:
 
 ``` R
 install.packages("likertsuite")
@@ -57,6 +55,10 @@ At present, the package exports the following functions:
     vectors. It goes beyond standard R summaries to show you missing
     data percentages, unique value counts, and basic distributions.
 
+5.  `weight_construction` Calculates and applies survey weights. It
+    ensures your sample actually represents the population you are
+    studying by correcting for over- or under-sampling.
+
 ## Citation
 
 The citation information for this package can be obtained easily when
@@ -66,20 +68,21 @@ you run `citation("likertsuite")` in your `R` console.
 
 
 citation("likertsuite")
-#> To cite package 'likertsuite' in publications use:
+#> To cite likertsuite in publications, please use
 #> 
-#>   Nmadu J (2026). _likertsuite: Likert Data Items Conversion,
-#>   Construction and Management_. R package version 0.0.0,
-#>   <https://github.com/JobNmadu/likertsuite>.
+#>   Nmadu, J. (2026). likertsuite: Likert Data Construction, Conversion,
+#>   Description and Management. R Package,
+#>   https://github.com/JobNmadu/likertsuite
 #> 
 #> A BibTeX entry for LaTeX users is
 #> 
 #>   @Manual{,
-#>     title = {likertsuite: Likert Data Items Conversion, Construction and Management},
 #>     author = {Job Nmadu},
+#>     title = {likertsuite: Likert Data Construction, Conversion, Description and Management},
+#>     note = {R package},
+#>     publisher = {GitHub},
 #>     year = {2026},
-#>     note = {R package version 0.0.0},
-#>     url = {https://github.com/JobNmadu/likertsuite},
+#>     url = {https://jobnmadu.github.io/likertsuite/},
 #>   }
 ```
 
@@ -92,7 +95,7 @@ below:
 
 ``` r
 
-install.packages(c("testthat", "knitr", "rmarkdown"))
+install.packages(c("testthat", "knitr", "rmarkdown", "tidyverse"))
 ```
 
 Note that a *warning* (not *error*) is thrown up while estimating the

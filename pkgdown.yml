@@ -2,8 +2,9 @@ pandoc: 3.8.3
 pkgdown: 2.2.1
 pkgdown_sha: ~
 articles:
+  likertsuite: likertsuite.html
   Starting_with_likertsuite: Starting_with_likertsuite.html
-last_built: 2026-12-30T01:14Z
+last_built: 2026-12-30T08:43Z
 urls:
   reference: https://jobnmadu.github.io/likertsuite/reference
   article: https://jobnmadu.github.io/likertsuite/articles
