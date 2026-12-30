@@ -1,5 +1,5 @@
 # Changelog
 
-## likertsuite 0.0.0
+## likertsuite 1.0.0 2026-09-01
 
-- Initial package setup.
+- Initial package setup and inaugural version launched.
