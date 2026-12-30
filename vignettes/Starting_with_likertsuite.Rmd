@@ -81,7 +81,7 @@ install.packages("likertsuite", repos = c("https://jobnmadu.r-universe.dev", "ht
 Suggested packages may need to be installed if not already installed on your machine. Some of the packages are listed below:
 
 ```{r install-suggested, echo = TRUE, eval = FALSE}
-install.packages(c("testthat", "knitr", "rmarkdown"))
+install.packages(c("testthat", "knitr", "rmarkdown", "tidyverse"))
 ```
 
 ## Citation

@@ -34,6 +34,7 @@ Imports:
 Suggests: 
     knitr,
     rmarkdown,
+    tidyverse,
     testthat (>= 3.0.0)
 VignetteBuilder: knitr, rmarkdown
 Config/testthat/edition: 3

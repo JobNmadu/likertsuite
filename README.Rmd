@@ -105,7 +105,7 @@ citation("likertsuite")
 Although not dependencies, the package derives functionally from a number of other packages and so may require you to install them if not already installed on your machine. Some of the packages are listed below:
 
 ```{r install-suggested, eval = FALSE}
-install.packages(c("testthat", "knitr", "rmarkdown"))
+install.packages(c("testthat", "knitr", "rmarkdown", "tidyverse"))
 ```
 
 Note that a *warning* (not _error_) is thrown up while estimating the RMSE for the `Ensembled with equal weight` model. It was thoroughly investigated and causes no harm. Efforts are still on to silence the warning, which I will soon. The warning is one of such issues that is general to R. If you set your _chunk option_ to `warning = FALSE` you will not notice the warning.  

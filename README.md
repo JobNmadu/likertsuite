@@ -121,7 +121,7 @@ already installed on your machine. Some of the packages are listed
 below:
 
 ``` r
-install.packages(c("testthat", "knitr", "rmarkdown"))
+install.packages(c("testthat", "knitr", "rmarkdown", "tidyverse"))
 ```
 
 Note that a *warning* (not *error*) is thrown up while estimating the
