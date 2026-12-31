@@ -1,7 +1,7 @@
 test_that("binary_construction works", {
 
   library(likertsuite)
-  library(tidyverse)
+  library(tidyverse, quietly = T)
 
   Likert <- c("Tertiary", "Secondary", "Primary", "Adult/In service",
               "Vocational/Skills acquisition", "Qur'anic", "None")

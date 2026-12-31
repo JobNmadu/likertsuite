@@ -2,7 +2,7 @@ Package: likertsuite
 Type: Package
 Title: Likert Data Construction, Conversion, Description and Management
 Version: 1.0.0
-Date: 2026-09-01
+Date: 2026-12-31
 Authors@R: c(
     person(given = "Job",
            family = "Nmadu",
@@ -18,7 +18,7 @@ Description: A toolkit designed for researchers and analysts to transform
     specific focus on Likert items and rating scores. It automates 
     processing steps to convert raw survey responses into structured data
     outputs optimized for regression, visualization, and further
-    statistical modeling.
+    statistical modeling (Koo & Yang, 2025).
 License: GPL(>= 3)
 Encoding: UTF-8
 LazyLoad: true

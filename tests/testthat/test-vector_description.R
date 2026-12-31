@@ -1,7 +1,7 @@
 test_that("vector_description works", {
 
   library(likertsuite)
-  library(tidyverse)
+  library(tidyverse, quietly = T)
 
   t1 <- vector_description(states_education, nat_num = "t")
   t2 <- vector_description(states_education$state04, nat_fre = "t")
