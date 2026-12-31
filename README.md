@@ -4,7 +4,8 @@
 <!-- This README requires access to the vignettes in the package. Please run
      devtools::install(build_vignettes = TRUE) before knitting this to README.md -->
 
-# likertsuite <img src="man/figures/oldlace2.png" align="right" alt="" width="150" height="150" />
+likertsuite
+<img src="man/figures/oldlace2.png" align="right" alt="" width="150" height="150" />
 
 <!-- Version 0.8-6 
 &#10;Version 1.0.0; documentation built for `likertsuite` 2026-12-31

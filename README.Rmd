@@ -25,7 +25,7 @@ dev_version <- getNamespaceVersion("likertsuite")
 ```
 
 
-# likertsuite  <img src="man/figures/oldlace2.png" align="right" alt="" width="150" height="150" />  
+likertsuite  <img src="man/figures/oldlace2.png" align="right" alt="" width="150" height="150" />  
 
 
 <!-- Version 0.8-6 

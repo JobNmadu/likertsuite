@@ -38,9 +38,9 @@ library(tidyverse, quietly = T)
 
 `likertsuite` is on development but very functional and stable and is actively being watched for any issue.
 
-<!--  
-
-# likertsuite  <img src="../man/figures/logo.png" align="right" alt="" width="150" height="150" />  -->
+<!-- 
+likertsuite  <img src="../man/figures/oldlace2.png" align="right" alt="" width="150" height="150"
+ -->
 
 <!-- badges: start -->
 
