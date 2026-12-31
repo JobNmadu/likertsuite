@@ -18,7 +18,7 @@ Description: A toolkit designed for researchers and analysts to transform
     specific focus on Likert items and rating scores. It automates 
     processing steps to convert raw survey responses into structured data
     outputs optimized for regression, visualization, and further
-    statistical modeling (Koo & Yang, 2025).
+    statistical modeling (Koo & Yang, 2025, doi.org/10.3390/encyclopedia5010018).
 License: GPL(>= 3)
 Encoding: UTF-8
 LazyLoad: true
