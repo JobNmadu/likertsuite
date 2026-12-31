@@ -7,7 +7,7 @@ data diagnostics by providing functions to clean, reshape, and prepare
 survey data, with a specific focus on Likert items and rating scores. It
 automates processing steps to convert raw survey responses into
 structured data outputs optimized for regression, visualization, and
-further statistical modeling.
+further statistical modeling (Koo & Yang, 2025).
 
 ## Installation
 
@@ -112,6 +112,9 @@ particularly at this developmental stage, would be greatly welcome and
 appreciated. Please fork your feedback at GitHub.
 
 ## Bibliography
+
+Koo, M. & Yang, S.-W. 2025. Likert-Type Scale. *Encyclopedia* 5(18).
+<https://doi.org/10.3390/encyclopedia5010018>
 
 ## Code of Conduct
 
