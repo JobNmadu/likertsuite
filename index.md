@@ -1,4 +1,4 @@
-# likertsuite ![](reference/figures/oldlace2.png)
+likertsuite ![](reference/figures/oldlace2.png)
 
 The **likertsuite** package is A toolkit designed for researchers and
 analysts to transform raw questionnaire data into clean, ready-to-use
