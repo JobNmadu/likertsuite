@@ -1,8 +1,5 @@
 # likertsuite Environment
 
-likertsuite \<img src=“../man/figures/oldlacse2.png” align=“right”
-alt=“” width=“150” height=“150”
-
 [![R-CMD-check](https://github.com/JobNmadu/likertsuite/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/JobNmadu/likertsuite/actions/workflows/R-CMD-check.yaml)
 [![registry status
 badge](https://jobnmadu.r-universe.dev/badges/:registry)](https://jobnmadu.r-universe.dev/)
