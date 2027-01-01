@@ -26,6 +26,33 @@
 #' likert_construction(states_income, Likerts = Likerts, Sign = Sign,
 #'    Break = Break, df1 = "many")
 #'
+#' Likerts <- c("Lowest", "Low", "Upper low", "Lower middle", "Middle",
+#' "Upper middle", "Lower high", "High", "Upper high")
+#'
+#' likert_construction(demosam$Primary, Likerts = Likerts)
+#'
+#' Likerts <- c("Low", "Upper low", "Lower middle", "Middle",
+#'              "Upper middle", "Lower high", "High")
+#'
+#' likert_construction(demosam$Primary, Likerts = Likerts)
+#'
+#' Likerts <- c("Low", "Middle", "Upper middle", "Lower high", "High")
+#'
+#' likert_construction(demosam$Primary, Likerts = Likerts)
+#'
+#' Likerts <- c("Lowest", "Low", "Upper low", "Lower middle", "Middle",
+#'              "Upper middle", "Lower high", "High", "Upper high")
+#'
+#' likert_construction(demosam, Likerts = Likerts, df1 = "many")
+#'
+#' Likerts <- c("Low", "Upper low", "Lower middle", "Middle",
+#'              "Upper middle", "Lower high", "High")
+#'
+#' likert_construction(demosam, Likerts = Likerts, df1 = "many")
+#'
+#' Likerts <- c("Low", "Middle", "Upper middle", "Lower high", "High")
+#'
+#' likert_construction(demosam, Likerts = Likerts, df1 = "many")
 likert_construction <- function(data, Likerts, Sign = NULL, Break = NULL,
                                 df1 = "one") {
 
@@ -46,12 +73,13 @@ likert_construction <- function(data, Likerts, Sign = NULL, Break = NULL,
 
     Score <- data.frame(Score =  data)
 
-    } else {
-      data1 <- data |>
-        tidyr::pivot_longer(cols = tidyselect::everything(),
-                            names_to = "name",
-                            values_to = "Score")
-      Score <- data.frame(Score = data1$Score)
+  } else {
+    data1 <- data |>
+      tidyr::pivot_longer(cols = tidyselect::everything(),
+                          names_to = "name",
+                          values_to = "Score")
+    Score <- data.frame(Score = data1$Score)
+    Scores <- data1$Score
   }
 
   if (is.null(Sign)) {
@@ -68,15 +96,15 @@ likert_construction <- function(data, Likerts, Sign = NULL, Break = NULL,
                                  data == 1 ~ Likerts[9])
       } else {
 
-        df6 <- dplyr::case_when(value == 9 ~ Likerts[1],
-                                                 value == 8 ~ Likerts[2],
-                                                 value == 7 ~ Likerts[3],
-                                                 value == 6 ~ Likerts[4],
-                                                 value == 5 ~ Likerts[5],
-                                                 value == 4 ~ Likerts[6],
-                                                 value == 3 ~ Likerts[7],
-                                                 value == 2 ~ Likerts[8],
-                                                 value == 1 ~ Likerts[9])
+        df6 <- dplyr::case_when(Scores == 9 ~ Likerts[1],
+                                Scores == 8 ~ Likerts[2],
+                                Scores == 7 ~ Likerts[3],
+                                Scores == 6 ~ Likerts[4],
+                                Scores == 5 ~ Likerts[5],
+                                Scores == 4 ~ Likerts[6],
+                                Scores == 3 ~ Likerts[7],
+                                Scores == 2 ~ Likerts[8],
+                                Scores == 1 ~ Likerts[9])
 
         df7 <- data.frame(data1$name, df6)
         names(df7) <- c("name", "Score")
@@ -92,13 +120,13 @@ likert_construction <- function(data, Likerts, Sign = NULL, Break = NULL,
                                 data == 1 ~ Likerts[7])
       } else {
 
-        df6 <- dplyr::case_when(value == 7 ~ Likerts[1],
-                                                 value == 6 ~ Likerts[2],
-                                                 value == 5 ~ Likerts[3],
-                                                 value == 4 ~ Likerts[4],
-                                                 value == 3 ~ Likerts[5],
-                                                 value == 2 ~ Likerts[6],
-                                                 value == 1 ~ Likerts[7])
+        df6 <- dplyr::case_when(Scores == 7 ~ Likerts[1],
+                                Scores == 6 ~ Likerts[2],
+                                Scores == 5 ~ Likerts[3],
+                                Scores == 4 ~ Likerts[4],
+                                Scores == 3 ~ Likerts[5],
+                                Scores == 2 ~ Likerts[6],
+                                Scores == 1 ~ Likerts[7])
 
         df7 <- data.frame(data1$name, df6)
         names(df7) <- c("name", "Score")
@@ -110,9 +138,9 @@ likert_construction <- function(data, Likerts, Sign = NULL, Break = NULL,
                                     data == 1 ~ Likerts[3])
       } else {
 
-        df6 <- dplyr::case_when(value == 3 ~ Likerts[1],
-                                                 value == 2 ~ Likerts[2],
-                                                 value == 1 ~ Likerts[3])
+        df6 <- dplyr::case_when(Scores == 3 ~ Likerts[1],
+                                Scores == 2 ~ Likerts[2],
+                                Scores == 1 ~ Likerts[3])
 
         df7 <- data.frame(data1$name, df6)
         names(df7) <- c("name", "Score")
@@ -123,8 +151,8 @@ likert_construction <- function(data, Likerts, Sign = NULL, Break = NULL,
                                     data == 1 ~ Likerts[2])
       } else {
 
-        df6 <- dplyr::case_when(value == 2 ~ Likerts[1],
-                                                 value == 1 ~ Likerts[2])
+        df6 <- dplyr::case_when(Scores == 2 ~ Likerts[1],
+                                Scores == 1 ~ Likerts[2])
 
         df7 <- data.frame(data1$name, df6)
         names(df7) <- c("name", "Score")
@@ -138,11 +166,11 @@ likert_construction <- function(data, Likerts, Sign = NULL, Break = NULL,
                                     data == 1 ~ Likerts[5])
       } else {
 
-        df6 <- dplyr::case_when(value == 5 ~ Likerts[1],
-                                                 value == 4 ~ Likerts[2],
-                                                 value == 3 ~ Likerts[3],
-                                                 value == 2 ~ Likerts[4],
-                                                 value == 1 ~ Likerts[5])
+        df6 <- dplyr::case_when(Scores == 5 ~ Likerts[1],
+                                Scores == 4 ~ Likerts[2],
+                                Scores == 3 ~ Likerts[3],
+                                Scores == 2 ~ Likerts[4],
+                                Scores == 1 ~ Likerts[5])
 
         df7 <- data.frame(data1$name, df6)
         names(df7) <- c("name", "Score")
@@ -164,28 +192,32 @@ likert_construction <- function(data, Likerts, Sign = NULL, Break = NULL,
     # vectorized assignments
     Scale <- paste0(Score$Score, " ", Sign[idx], " ", Break[idx])
     Likerty <- Likerts[idx]
-}
+  }
 
-    if (df1 == "one" & is.null(Sign)) {
+  if (df1 == "one" & is.null(Sign)) {
 
-      df5 <- df5
+    df5 <- df5
 
-    } else if (df1 == "one" & !is.null(Sign)) {
+  } else if (df1 == "one" & !is.null(Sign)) {
 
-      df5 <- data.frame(Score, Likerty)
+    df5 <- data.frame(Score, Likerty)
 
-    } else {
+  } else if (df1 == "many"  & is.null(Sign)) {
 
-      df8 <- data.frame(data1, Scale, Likerty)
+    df5 <- df7
 
-      # Retun the new Likert
-      df7 <- df8[, c(1, 4)] |>
-        dplyr::group_by(name) |>
-        dplyr::mutate(row = dplyr::row_number()) |>
-        tidyr::pivot_wider(names_from = name, values_from = Likerty) |>
-        dplyr::select(-row) |>
-        tidyr::unnest(cols = tidyselect::everything())
-    }
+  } else {
+
+    df8 <- data.frame(data1, Scale, Likerty)
+
+    # Retun the new Likert
+    df7 <- df8[, c(1, 4)] |>
+      dplyr::group_by(name) |>
+      dplyr::mutate(row = dplyr::row_number()) |>
+      tidyr::pivot_wider(names_from = name, values_from = Likerty) |>
+      dplyr::select(-row) |>
+      tidyr::unnest(cols = tidyselect::everything())
+  }
 
   if (df1 == "one") {
 

@@ -33,4 +33,14 @@ Likert <- c("Tertiary", "Secondary", "Primary", "Adult/In service",
 Score <- c(5, 4, 3, 2, 2, 2, 0)
 likert_conversion(states_education, Likert, 7, Score, "t")
 likert_conversion(states_education$state01, Likert, 7, Score)
+
+Likert <- c("Tertiary", "Secondary", "Primary", "Adult/In service", "None")
+Score <- c(5, 4, 3, 2, 0)
+likert_conversion(states_education, Likert, 5, Score, "t")
+likert_conversion(states_education$state01, Likert, 5, Score)
+
+Likert <- c("Tertiary", "Secondary", "None")
+Score <- c(5, 4, 0)
+likert_conversion(states_education, Likert, 3, Score, "t")
+likert_conversion(states_education$state01, Likert, 3, Score)
 }

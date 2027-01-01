@@ -40,4 +40,31 @@ likert_construction(states_income$state01, Likerts = Likerts, Sign = Sign,
 likert_construction(states_income, Likerts = Likerts, Sign = Sign,
    Break = Break, df1 = "many")
 
+Likerts <- c("Lowest", "Low", "Upper low", "Lower middle", "Middle",
+"Upper middle", "Lower high", "High", "Upper high")
+
+likert_construction(demosam$Primary, Likerts = Likerts)
+
+Likerts <- c("Low", "Upper low", "Lower middle", "Middle",
+             "Upper middle", "Lower high", "High")
+
+likert_construction(demosam$Primary, Likerts = Likerts)
+
+Likerts <- c("Low", "Middle", "Upper middle", "Lower high", "High")
+
+likert_construction(demosam$Primary, Likerts = Likerts)
+
+Likerts <- c("Lowest", "Low", "Upper low", "Lower middle", "Middle",
+             "Upper middle", "Lower high", "High", "Upper high")
+
+likert_construction(demosam, Likerts = Likerts, df1 = "many")
+
+Likerts <- c("Low", "Upper low", "Lower middle", "Middle",
+             "Upper middle", "Lower high", "High")
+
+likert_construction(demosam, Likerts = Likerts, df1 = "many")
+
+Likerts <- c("Low", "Middle", "Upper middle", "Lower high", "High")
+
+likert_construction(demosam, Likerts = Likerts, df1 = "many")
 }
