@@ -23,3 +23,5 @@ Data included in the package
   : Cross-sectional data for some states in Nigeria
 - [`states_income`](https://jobnmadu.github.io/likertsuite/reference/states_income.md)
   : Cross-sectional data for some states in Nigeria
+- [`demosam`](https://jobnmadu.github.io/likertsuite/reference/demosam.md)
+  : Cross-sectional data

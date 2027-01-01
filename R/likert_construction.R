@@ -83,8 +83,8 @@ likert_construction <- function(data, Likerts, Sign = NULL, Break = NULL,
   }
 
   if (is.null(Sign)) {
-    if (Level == 9) {
-      if (df1 == "one") {
+    if (df1 == "one") {
+      if (Level == 9) {
         df5 <-  dplyr::case_when(data == 9 ~ Likerts[1],
                                  data == 8 ~ Likerts[2],
                                  data == 7 ~ Likerts[3],
@@ -94,7 +94,33 @@ likert_construction <- function(data, Likerts, Sign = NULL, Break = NULL,
                                  data == 3 ~ Likerts[7],
                                  data == 2 ~ Likerts[8],
                                  data == 1 ~ Likerts[9])
+      } else if (Level == 7) {
+
+        df5 <- dplyr::case_when(data == 7 ~ Likerts[1],
+                                data == 6 ~ Likerts[2],
+                                data == 5 ~ Likerts[3],
+                                data == 4 ~ Likerts[4],
+                                data == 3 ~ Likerts[5],
+                                data == 2 ~ Likerts[6],
+                                data == 1 ~ Likerts[7])
+      } else if (Level == 3) {
+
+        df5 <-     dplyr::case_when(data == 3 ~ Likerts[1],
+                                    data == 2 ~ Likerts[2],
+                                    data == 1 ~ Likerts[3])
+      } else if (Level == 2) {
+
+        df5 <-     dplyr::case_when(data == 2 ~ Likerts[1],
+                                    data == 1 ~ Likerts[2])
       } else {
+        df5 <-     dplyr::case_when(data == 5 ~ Likerts[1],
+                                    data == 4 ~ Likerts[2],
+                                    data == 3 ~ Likerts[3],
+                                    data == 2 ~ Likerts[4],
+                                    data == 1 ~ Likerts[5])
+      }
+    } else if (df1 == "many") {
+      if (Level == 9) {
 
         df6 <- dplyr::case_when(Scores == 9 ~ Likerts[1],
                                 Scores == 8 ~ Likerts[2],
@@ -108,35 +134,21 @@ likert_construction <- function(data, Likerts, Sign = NULL, Break = NULL,
 
         df7 <- data.frame(data1$name, df6)
         names(df7) <- c("name", "Score")
-      }
-    } else if (Level == 7) {
-      if (df1 == "one") {
-        df5 <- dplyr::case_when(data == 7 ~ Likerts[1],
-                                data == 6 ~ Likerts[2],
-                                data == 5 ~ Likerts[3],
-                                data == 4 ~ Likerts[4],
-                                data == 3 ~ Likerts[5],
-                                data == 2 ~ Likerts[6],
-                                data == 1 ~ Likerts[7])
-      } else {
 
-        df6 <- dplyr::case_when(Scores == 7 ~ Likerts[1],
-                                Scores == 6 ~ Likerts[2],
-                                Scores == 5 ~ Likerts[3],
-                                Scores == 4 ~ Likerts[4],
-                                Scores == 3 ~ Likerts[5],
-                                Scores == 2 ~ Likerts[6],
-                                Scores == 1 ~ Likerts[7])
+      } else if (Level == 7) {
+
+        ddf6 <- dplyr::case_when(Scores == 7 ~ Likerts[1],
+                                 Scores == 6 ~ Likerts[2],
+                                 Scores == 5 ~ Likerts[3],
+                                 Scores == 4 ~ Likerts[4],
+                                 Scores == 3 ~ Likerts[5],
+                                 Scores == 2 ~ Likerts[6],
+                                 Scores == 1 ~ Likerts[7])
 
         df7 <- data.frame(data1$name, df6)
         names(df7) <- c("name", "Score")
-      }
-    } else if (Level == 3) {
-      if (df1 == "one") {
-        df5 <-     dplyr::case_when(data == 3 ~ Likerts[1],
-                                    data == 2 ~ Likerts[2],
-                                    data == 1 ~ Likerts[3])
-      } else {
+
+      } else if (Level == 3) {
 
         df6 <- dplyr::case_when(Scores == 3 ~ Likerts[1],
                                 Scores == 2 ~ Likerts[2],
@@ -144,26 +156,15 @@ likert_construction <- function(data, Likerts, Sign = NULL, Break = NULL,
 
         df7 <- data.frame(data1$name, df6)
         names(df7) <- c("name", "Score")
-      }
-    } else if (Level == 2) {
-      if (df1 == "one") {
-        df5 <-     dplyr::case_when(data == 2 ~ Likerts[1],
-                                    data == 1 ~ Likerts[2])
-      } else {
+
+      } else if (Level == 2) {
 
         df6 <- dplyr::case_when(Scores == 2 ~ Likerts[1],
                                 Scores == 1 ~ Likerts[2])
 
         df7 <- data.frame(data1$name, df6)
         names(df7) <- c("name", "Score")
-      }
-    } else{
-      if (df1 == "one") {
-        df5 <-     dplyr::case_when(data == 5 ~ Likerts[1],
-                                    data == 4 ~ Likerts[2],
-                                    data == 3 ~ Likerts[3],
-                                    data == 2 ~ Likerts[4],
-                                    data == 1 ~ Likerts[5])
+
       } else {
 
         df6 <- dplyr::case_when(Scores == 5 ~ Likerts[1],
@@ -174,6 +175,7 @@ likert_construction <- function(data, Likerts, Sign = NULL, Break = NULL,
 
         df7 <- data.frame(data1$name, df6)
         names(df7) <- c("name", "Score")
+
       }
     }
   } else {

@@ -118,6 +118,54 @@ Defaults to TRUE, i.e., one column.</p></dd>
 <span class="r-out co"><span class="r-pr">#&gt;</span>  [75] 4 4 5 4 3 2 4 5 5 4 0 4 3 2 0 4 4 5 3 0 2 4 0 4 3 4 5 5 4 5 4 4 4 3 3 5 5</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> [112] 5 5 5 0 5 0 5 5 5 5 4 5 5 4 5 5 5 5 3 5 5 5 4 3 5 5 5 2 5 4 5 5 5 5 5 5 4</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> [149] 4 5 5 5 3 5 3 4 5 5 5 4</span>
+<span class="r-in"><span></span></span>
+<span class="r-in"><span><span class="va">Likert</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span><span class="st">"Tertiary"</span>, <span class="st">"Secondary"</span>, <span class="st">"Primary"</span>, <span class="st">"Adult/In service"</span>, <span class="st">"None"</span><span class="op">)</span></span></span>
+<span class="r-in"><span><span class="va">Score</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span><span class="fl">5</span>, <span class="fl">4</span>, <span class="fl">3</span>, <span class="fl">2</span>, <span class="fl">0</span><span class="op">)</span></span></span>
+<span class="r-in"><span><span class="fu">likert_conversion</span><span class="op">(</span><span class="va">states_education</span>, <span class="va">Likert</span>, <span class="fl">5</span>, <span class="va">Score</span>, <span class="st">"t"</span><span class="op">)</span></span></span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #949494;"># A tibble: 160 × 8</span></span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>    state01 state02 state03 state04 state05 state06 state07 state08</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>      <span style="color: #949494; font-style: italic;">&lt;dbl&gt;</span>   <span style="color: #949494; font-style: italic;">&lt;dbl&gt;</span>   <span style="color: #949494; font-style: italic;">&lt;dbl&gt;</span>   <span style="color: #949494; font-style: italic;">&lt;dbl&gt;</span>   <span style="color: #949494; font-style: italic;">&lt;dbl&gt;</span>   <span style="color: #949494; font-style: italic;">&lt;dbl&gt;</span>   <span style="color: #949494; font-style: italic;">&lt;dbl&gt;</span>   <span style="color: #949494; font-style: italic;">&lt;dbl&gt;</span></span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #BCBCBC;"> 1</span>       4       5       5       5       3       4       4       5</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #BCBCBC;"> 2</span>       0       4       4       4       3       4       3       5</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #BCBCBC;"> 3</span>       0       4       4       4       0       3       0       5</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #BCBCBC;"> 4</span>       4       5       3       4       3       4       4       5</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #BCBCBC;"> 5</span>       5       4       5       4       4       4       4       5</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #BCBCBC;"> 6</span>       4       5       0       3       4       5       0       4</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #BCBCBC;"> 7</span>       0       5       4       0       4       0       3       4</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #BCBCBC;"> 8</span>       4       5       5       4       0       4       0       5</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #BCBCBC;"> 9</span>       0       5       5       4       0       4       3       4</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #BCBCBC;">10</span>       4       4       4       4       3       2       4       5</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #949494;"># ℹ 150 more rows</span></span>
+<span class="r-in"><span><span class="fu">likert_conversion</span><span class="op">(</span><span class="va">states_education</span><span class="op">$</span><span class="va">state01</span>, <span class="va">Likert</span>, <span class="fl">5</span>, <span class="va">Score</span><span class="op">)</span></span></span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>   [1] 4 0 0 4 5 4 0 4 0 4 4 5 5 0 5 4 5 5 0 3 5 4 4 0 0 4 0 5 3 5 5 5 5 5 0 3 5</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>  [38] 0 4 0 2 5 5 5 0 5 0 3 2 5 5 5 4 0 4 5 4 4 4 4 4 5 4 4 5 3 4 3 3 5 4 4 5 4</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>  [75] 4 4 5 4 3 0 4 5 5 4 0 4 3 0 0 4 4 5 3 0 2 4 0 4 3 4 5 5 4 5 4 4 4 3 3 5 5</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> [112] 5 5 5 0 5 0 5 5 5 5 4 5 5 4 5 5 5 5 3 5 5 5 4 3 5 5 5 0 5 4 5 5 5 5 5 5 4</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> [149] 4 5 5 5 3 5 3 4 5 5 5 4</span>
+<span class="r-in"><span></span></span>
+<span class="r-in"><span><span class="va">Likert</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span><span class="st">"Tertiary"</span>, <span class="st">"Secondary"</span>, <span class="st">"None"</span><span class="op">)</span></span></span>
+<span class="r-in"><span><span class="va">Score</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span><span class="fl">5</span>, <span class="fl">4</span>, <span class="fl">0</span><span class="op">)</span></span></span>
+<span class="r-in"><span><span class="fu">likert_conversion</span><span class="op">(</span><span class="va">states_education</span>, <span class="va">Likert</span>, <span class="fl">3</span>, <span class="va">Score</span>, <span class="st">"t"</span><span class="op">)</span></span></span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #949494;"># A tibble: 160 × 8</span></span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>    state01 state02 state03 state04 state05 state06 state07 state08</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>      <span style="color: #949494; font-style: italic;">&lt;dbl&gt;</span>   <span style="color: #949494; font-style: italic;">&lt;dbl&gt;</span>   <span style="color: #949494; font-style: italic;">&lt;dbl&gt;</span>   <span style="color: #949494; font-style: italic;">&lt;dbl&gt;</span>   <span style="color: #949494; font-style: italic;">&lt;dbl&gt;</span>   <span style="color: #949494; font-style: italic;">&lt;dbl&gt;</span>   <span style="color: #949494; font-style: italic;">&lt;dbl&gt;</span>   <span style="color: #949494; font-style: italic;">&lt;dbl&gt;</span></span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #BCBCBC;"> 1</span>       4       5       5       5       0       4       4       5</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #BCBCBC;"> 2</span>       0       4       4       4       0       4       0       5</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #BCBCBC;"> 3</span>       0       4       4       4       0       0       0       5</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #BCBCBC;"> 4</span>       4       5       0       4       0       4       4       5</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #BCBCBC;"> 5</span>       5       4       5       4       4       4       4       5</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #BCBCBC;"> 6</span>       4       5       0       0       4       5       0       4</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #BCBCBC;"> 7</span>       0       5       4       0       4       0       0       4</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #BCBCBC;"> 8</span>       4       5       5       4       0       4       0       5</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #BCBCBC;"> 9</span>       0       5       5       4       0       4       0       4</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #BCBCBC;">10</span>       4       4       4       4       0       0       4       5</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #949494;"># ℹ 150 more rows</span></span>
+<span class="r-in"><span><span class="fu">likert_conversion</span><span class="op">(</span><span class="va">states_education</span><span class="op">$</span><span class="va">state01</span>, <span class="va">Likert</span>, <span class="fl">3</span>, <span class="va">Score</span><span class="op">)</span></span></span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>   [1] 4 0 0 4 5 4 0 4 0 4 4 5 5 0 5 4 5 5 0 0 5 4 4 0 0 4 0 5 0 5 5 5 5 5 0 0 5</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>  [38] 0 4 0 0 5 5 5 0 5 0 0 0 5 5 5 4 0 4 5 4 4 4 4 4 5 4 4 5 0 4 0 0 5 4 4 5 4</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>  [75] 4 4 5 4 0 0 4 5 5 4 0 4 0 0 0 4 4 5 0 0 0 4 0 4 0 4 5 5 4 5 4 4 4 0 0 5 5</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> [112] 5 5 5 0 5 0 5 5 5 5 4 5 5 4 5 5 5 5 0 5 5 5 4 0 5 5 5 0 5 4 5 5 5 5 5 5 4</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> [149] 4 5 5 5 0 5 0 4 5 5 5 4</span>
 </code></pre></div>
     </div>
   </main><aside class="col-md-3"><nav id="toc" aria-label="Table of contents"><h2>On this page</h2>

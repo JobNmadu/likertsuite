@@ -1,4 +1,4 @@
-# likertsuite ![](reference/figures/oldlace2.png)
+likertsuite ![](reference/figures/oldlace2.png)
 
 The **likertsuite** package is A toolkit designed for researchers and
 analysts to transform raw questionnaire data into clean, ready-to-use
@@ -140,6 +140,8 @@ Data included in the package
   : Cross-sectional data for some states in Nigeria
 - [`states_income`](https://jobnmadu.github.io/likertsuite/reference/states_income.md)
   : Cross-sectional data for some states in Nigeria
+- [`demosam`](https://jobnmadu.github.io/likertsuite/reference/demosam.md)
+  : Cross-sectional data
 
 # Articles
 
