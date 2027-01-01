@@ -37,9 +37,9 @@ library(tidyverse, quietly = T)
 
 ```
 
-<!-- 
+
 likertsuite  <img src="../man/figures/oldlacse2.png" align="right" alt="" width="150" height="150"
- --> 
+
 
 <!-- badges: start -->
 
