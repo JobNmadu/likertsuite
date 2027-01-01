@@ -204,7 +204,7 @@ likert_construction <- function(data, Likerts, Sign = NULL, Break = NULL,
 
   } else if (df1 == "many"  & is.null(Sign)) {
 
-    df5 <- df7
+    df7 <- df7
 
   } else {
 
