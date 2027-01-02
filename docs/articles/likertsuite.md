@@ -102,7 +102,7 @@ scales look uniform.
 ### Example
 
 \
-[`library`](https://rdrr.io/r/base/library.html)`(`[`likertsuite`](https://github.com/JobNmadu/likertsuite/)`)`\
+[`library`](https://rdrr.io/r/base/library.html)`(`[`likertsuite`](https://github.com/JobNmadu/likertsuite)`)`\
 \
 `Break`` ``<-`` `[`c`](https://rdrr.io/r/base/c.html)`(`\
 `  ``55900``, ``111000``, ``167000``, ``222000``, ``278000``, ``333000``, ``389000``,`\
