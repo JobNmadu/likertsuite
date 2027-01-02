@@ -57,7 +57,7 @@ likert_construction <- function(data, Likerts, Sign = NULL, Break = NULL,
                                 df1 = "one") {
 
   df1 <- df1
-  Level <- length(Break)
+  Level <- length(Likerts)
   Sign <- Sign
   Break <- Break
   Scale <- 0
@@ -137,7 +137,7 @@ likert_construction <- function(data, Likerts, Sign = NULL, Break = NULL,
 
       } else if (Level == 7) {
 
-        ddf6 <- dplyr::case_when(Scores == 7 ~ Likerts[1],
+        df6 <- dplyr::case_when(Scores == 7 ~ Likerts[1],
                                  Scores == 6 ~ Likerts[2],
                                  Scores == 5 ~ Likerts[3],
                                  Scores == 4 ~ Likerts[4],
