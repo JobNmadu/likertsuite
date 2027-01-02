@@ -232,73 +232,73 @@ Likerts <- c("Lowest", "Low", "Upper low", "Lower middle", "Middle",
 "Upper middle", "Lower high", "High", "Upper high")
 
 likert_construction(demosam$Primary, Likerts = Likerts)
-#>   [1] "Low"          "Low"          "Low"          "Low"          "Lowest"      
-#>   [6] NA             NA             "Lower middle" "Low"          "Low"         
-#>  [11] "Low"          "Low"          NA             "Low"          NA            
-#>  [16] "Low"          "Low"          "Lower middle" "Low"          "Low"         
-#>  [21] NA             "Low"          NA             NA             "Low"         
-#>  [26] NA             "Low"          "Lower middle" "Low"          NA            
-#>  [31] NA             "Low"          NA             NA             NA            
-#>  [36] "Low"          "Low"          NA             NA             "Low"         
-#>  [41] "Low"          "Low"          "Lower middle" "Low"          "Low"         
-#>  [46] "Low"          "Low"          "Low"          "Low"          "Low"         
-#>  [51] NA             NA             "Low"          NA             NA            
-#>  [56] NA             NA             "Middle"       "Low"          NA            
+#>   [1] "Upper middle" "Upper middle" "Upper middle" "Upper middle" "Middle"      
+#>   [6] "Lower middle" "Upper low"    "High"         "Upper middle" "Upper middle"
+#>  [11] "Upper middle" "Upper middle" "Lower middle" "Upper middle" "Low"         
+#>  [16] "Upper middle" "Upper middle" "High"         "Upper middle" "Upper middle"
+#>  [21] "Low"          "Upper middle" NA             NA             "Upper middle"
+#>  [26] NA             "Upper middle" "High"         "Upper middle" "Low"         
+#>  [31] NA             "Upper middle" NA             NA             "Lower middle"
+#>  [36] "Upper middle" "Upper middle" "Lower middle" "Low"          "Upper middle"
+#>  [41] "Upper middle" "Upper middle" "High"         "Upper middle" "Upper middle"
+#>  [46] "Upper middle" "Upper middle" "Upper middle" "Upper middle" "Upper middle"
+#>  [51] NA             NA             "Upper middle" NA             NA            
+#>  [56] NA             NA             "Upper high"   "Upper middle" NA            
 #>  [61] NA             NA             NA             NA             NA            
-#>  [66] "Low"          NA             "Upper low"    "Low"          "Low"         
-#>  [71] "Low"          "Low"          "Low"          "Low"          NA            
-#>  [76] NA             NA             NA             "Upper low"    NA            
-#>  [81] NA             NA             NA             NA             "Low"         
-#>  [86] "Low"          "Low"          "Low"          "Low"          "Low"         
-#>  [91] "Low"          "Low"          "Low"          "Low"          "Low"         
-#>  [96] "Low"          "Low"          "Low"          "Low"          NA            
-#> [101] NA             "Low"          NA             NA             "Low"         
-#> [106] NA             "Low"          "Low"          "Low"          NA            
-#> [111] NA             "Low"          "Low"          "Low"          "Low"         
-#> [116] "Low"          "Low"          "Low"          "Low"          NA            
-#> [121] "Low"          NA             NA             "Low"          "Low"         
-#> [126] "Middle"       NA             "Low"          "Low"          "Upper low"   
-#> [131] NA             "Lower middle" NA             "Low"          "Low"         
-#> [136] "Low"          "Low"          NA             "Lowest"       "Upper low"   
-#> [141] NA             "Upper low"    "Low"          "Low"          "Low"         
-#> [146] "Low"          "Low"          "Lowest"       "Lower middle" "Low"         
-#> [151] "Lower middle"
+#>  [66] "Upper middle" NA             "Lower high"   "Upper middle" "Upper middle"
+#>  [71] "Upper middle" "Upper middle" "Upper middle" "Upper middle" NA            
+#>  [76] NA             NA             NA             "Lower high"   NA            
+#>  [81] NA             NA             NA             NA             "Upper middle"
+#>  [86] "Upper middle" "Upper middle" "Upper middle" "Upper middle" "Upper middle"
+#>  [91] "Upper middle" "Upper middle" "Upper middle" "Upper middle" "Upper middle"
+#>  [96] "Upper middle" "Upper middle" "Upper middle" "Upper middle" NA            
+#> [101] NA             "Upper middle" NA             NA             "Upper middle"
+#> [106] NA             "Upper middle" "Upper middle" "Upper middle" NA            
+#> [111] NA             "Upper middle" "Upper middle" "Upper middle" "Upper middle"
+#> [116] "Upper middle" "Upper middle" "Upper middle" "Upper middle" NA            
+#> [121] "Upper middle" "Lower middle" "Upper low"    "Upper middle" "Upper middle"
+#> [126] "Upper high"   NA             "Upper middle" "Upper middle" "Lower high"  
+#> [131] "Low"          "High"         NA             "Upper middle" "Upper middle"
+#> [136] "Upper middle" "Upper middle" "Lower middle" "Middle"       "Lower high"  
+#> [141] "Lower middle" "Lower high"   "Upper middle" "Upper middle" "Upper middle"
+#> [146] "Upper middle" "Upper middle" "Middle"       "High"         "Upper middle"
+#> [151] "High"        
 
 Likerts <- c("Low", "Upper low", "Lower middle", "Middle",
              "Upper middle", "Lower high", "High")
 
 likert_construction(demosam$Primary, Likerts = Likerts)
-#>   [1] "Upper low"    "Upper low"    "Upper low"    "Upper low"    "Low"         
-#>   [6] NA             NA             "Middle"       "Upper low"    "Upper low"   
-#>  [11] "Upper low"    "Upper low"    NA             "Upper low"    NA            
-#>  [16] "Upper low"    "Upper low"    "Middle"       "Upper low"    "Upper low"   
-#>  [21] NA             "Upper low"    NA             NA             "Upper low"   
-#>  [26] NA             "Upper low"    "Middle"       "Upper low"    NA            
-#>  [31] NA             "Upper low"    NA             NA             NA            
-#>  [36] "Upper low"    "Upper low"    NA             NA             "Upper low"   
-#>  [41] "Upper low"    "Upper low"    "Middle"       "Upper low"    "Upper low"   
-#>  [46] "Upper low"    "Upper low"    "Upper low"    "Upper low"    "Upper low"   
-#>  [51] NA             NA             "Upper low"    NA             NA            
-#>  [56] NA             NA             "Upper middle" "Upper low"    NA            
+#>   [1] "Middle"       "Middle"       "Middle"       "Middle"       "Lower middle"
+#>   [6] "Upper low"    "Low"          "Lower high"   "Middle"       "Middle"      
+#>  [11] "Middle"       "Middle"       "Upper low"    "Middle"       NA            
+#>  [16] "Middle"       "Middle"       "Lower high"   "Middle"       "Middle"      
+#>  [21] NA             "Middle"       NA             NA             "Middle"      
+#>  [26] NA             "Middle"       "Lower high"   "Middle"       NA            
+#>  [31] NA             "Middle"       NA             NA             "Upper low"   
+#>  [36] "Middle"       "Middle"       "Upper low"    NA             "Middle"      
+#>  [41] "Middle"       "Middle"       "Lower high"   "Middle"       "Middle"      
+#>  [46] "Middle"       "Middle"       "Middle"       "Middle"       "Middle"      
+#>  [51] NA             NA             "Middle"       NA             NA            
+#>  [56] NA             NA             "High"         "Middle"       NA            
 #>  [61] NA             NA             NA             NA             NA            
-#>  [66] "Upper low"    NA             "Lower middle" "Upper low"    "Upper low"   
-#>  [71] "Upper low"    "Upper low"    "Upper low"    "Upper low"    NA            
-#>  [76] NA             NA             NA             "Lower middle" NA            
-#>  [81] NA             NA             NA             NA             "Upper low"   
-#>  [86] "Upper low"    "Upper low"    "Upper low"    "Upper low"    "Upper low"   
-#>  [91] "Upper low"    "Upper low"    "Upper low"    "Upper low"    "Upper low"   
-#>  [96] "Upper low"    "Upper low"    "Upper low"    "Upper low"    NA            
-#> [101] NA             "Upper low"    NA             NA             "Upper low"   
-#> [106] NA             "Upper low"    "Upper low"    "Upper low"    NA            
-#> [111] NA             "Upper low"    "Upper low"    "Upper low"    "Upper low"   
-#> [116] "Upper low"    "Upper low"    "Upper low"    "Upper low"    NA            
-#> [121] "Upper low"    NA             NA             "Upper low"    "Upper low"   
-#> [126] "Upper middle" NA             "Upper low"    "Upper low"    "Lower middle"
-#> [131] NA             "Middle"       NA             "Upper low"    "Upper low"   
-#> [136] "Upper low"    "Upper low"    NA             "Low"          "Lower middle"
-#> [141] NA             "Lower middle" "Upper low"    "Upper low"    "Upper low"   
-#> [146] "Upper low"    "Upper low"    "Low"          "Middle"       "Upper low"   
-#> [151] "Middle"      
+#>  [66] "Middle"       NA             "Upper middle" "Middle"       "Middle"      
+#>  [71] "Middle"       "Middle"       "Middle"       "Middle"       NA            
+#>  [76] NA             NA             NA             "Upper middle" NA            
+#>  [81] NA             NA             NA             NA             "Middle"      
+#>  [86] "Middle"       "Middle"       "Middle"       "Middle"       "Middle"      
+#>  [91] "Middle"       "Middle"       "Middle"       "Middle"       "Middle"      
+#>  [96] "Middle"       "Middle"       "Middle"       "Middle"       NA            
+#> [101] NA             "Middle"       NA             NA             "Middle"      
+#> [106] NA             "Middle"       "Middle"       "Middle"       NA            
+#> [111] NA             "Middle"       "Middle"       "Middle"       "Middle"      
+#> [116] "Middle"       "Middle"       "Middle"       "Middle"       NA            
+#> [121] "Middle"       "Upper low"    "Low"          "Middle"       "Middle"      
+#> [126] "High"         NA             "Middle"       "Middle"       "Upper middle"
+#> [131] NA             "Lower high"   NA             "Middle"       "Middle"      
+#> [136] "Middle"       "Middle"       "Upper low"    "Lower middle" "Upper middle"
+#> [141] "Upper low"    "Upper middle" "Middle"       "Middle"       "Middle"      
+#> [146] "Middle"       "Middle"       "Lower middle" "Lower high"   "Middle"      
+#> [151] "Lower high"  
 
 Likerts <- c("Low", "Middle", "Upper middle", "Lower high", "High")
 
@@ -340,616 +340,616 @@ Likerts <- c("Lowest", "Low", "Upper low", "Lower middle", "Middle",
 
 likert_construction(demosam, Likerts = Likerts, df1 = "many")
 #>          name        Score
-#> 1     Primary          Low
-#> 2   Secondary       Middle
-#> 3     Primary          Low
-#> 4   Secondary       Middle
-#> 5     Primary          Low
-#> 6   Secondary       Middle
-#> 7     Primary          Low
-#> 8   Secondary       Middle
-#> 9     Primary       Lowest
-#> 10  Secondary    Upper low
-#> 11    Primary         <NA>
-#> 12  Secondary       Middle
-#> 13    Primary         <NA>
-#> 14  Secondary       Middle
-#> 15    Primary Lower middle
-#> 16  Secondary       Middle
-#> 17    Primary          Low
-#> 18  Secondary       Middle
-#> 19    Primary          Low
-#> 20  Secondary       Middle
-#> 21    Primary          Low
-#> 22  Secondary       Middle
-#> 23    Primary          Low
-#> 24  Secondary       Middle
-#> 25    Primary         <NA>
-#> 26  Secondary       Middle
-#> 27    Primary          Low
-#> 28  Secondary       Middle
-#> 29    Primary         <NA>
-#> 30  Secondary       Middle
-#> 31    Primary          Low
-#> 32  Secondary       Middle
-#> 33    Primary          Low
-#> 34  Secondary       Middle
-#> 35    Primary Lower middle
-#> 36  Secondary       Middle
-#> 37    Primary          Low
-#> 38  Secondary       Middle
-#> 39    Primary          Low
-#> 40  Secondary       Middle
-#> 41    Primary         <NA>
-#> 42  Secondary       Middle
-#> 43    Primary          Low
-#> 44  Secondary       Middle
+#> 1     Primary Upper middle
+#> 2   Secondary   Upper high
+#> 3     Primary Upper middle
+#> 4   Secondary   Upper high
+#> 5     Primary Upper middle
+#> 6   Secondary   Upper high
+#> 7     Primary Upper middle
+#> 8   Secondary   Upper high
+#> 9     Primary       Middle
+#> 10  Secondary   Lower high
+#> 11    Primary Lower middle
+#> 12  Secondary   Upper high
+#> 13    Primary    Upper low
+#> 14  Secondary   Upper high
+#> 15    Primary         High
+#> 16  Secondary   Upper high
+#> 17    Primary Upper middle
+#> 18  Secondary   Upper high
+#> 19    Primary Upper middle
+#> 20  Secondary   Upper high
+#> 21    Primary Upper middle
+#> 22  Secondary   Upper high
+#> 23    Primary Upper middle
+#> 24  Secondary   Upper high
+#> 25    Primary Lower middle
+#> 26  Secondary   Upper high
+#> 27    Primary Upper middle
+#> 28  Secondary   Upper high
+#> 29    Primary          Low
+#> 30  Secondary   Upper high
+#> 31    Primary Upper middle
+#> 32  Secondary   Upper high
+#> 33    Primary Upper middle
+#> 34  Secondary   Upper high
+#> 35    Primary         High
+#> 36  Secondary   Upper high
+#> 37    Primary Upper middle
+#> 38  Secondary   Upper high
+#> 39    Primary Upper middle
+#> 40  Secondary   Upper high
+#> 41    Primary          Low
+#> 42  Secondary   Upper high
+#> 43    Primary Upper middle
+#> 44  Secondary   Upper high
 #> 45    Primary         <NA>
-#> 46  Secondary       Middle
+#> 46  Secondary   Upper high
 #> 47    Primary         <NA>
-#> 48  Secondary       Middle
-#> 49    Primary          Low
-#> 50  Secondary       Middle
+#> 48  Secondary   Upper high
+#> 49    Primary Upper middle
+#> 50  Secondary   Upper high
 #> 51    Primary         <NA>
-#> 52  Secondary       Middle
-#> 53    Primary          Low
-#> 54  Secondary       Middle
-#> 55    Primary Lower middle
-#> 56  Secondary       Middle
-#> 57    Primary          Low
-#> 58  Secondary       Middle
-#> 59    Primary         <NA>
-#> 60  Secondary       Middle
+#> 52  Secondary   Upper high
+#> 53    Primary Upper middle
+#> 54  Secondary   Upper high
+#> 55    Primary         High
+#> 56  Secondary   Upper high
+#> 57    Primary Upper middle
+#> 58  Secondary   Upper high
+#> 59    Primary          Low
+#> 60  Secondary   Upper high
 #> 61    Primary         <NA>
-#> 62  Secondary Lower middle
-#> 63    Primary          Low
-#> 64  Secondary       Middle
+#> 62  Secondary         High
+#> 63    Primary Upper middle
+#> 64  Secondary   Upper high
 #> 65    Primary         <NA>
-#> 66  Secondary       Middle
+#> 66  Secondary   Upper high
 #> 67    Primary         <NA>
-#> 68  Secondary       Middle
-#> 69    Primary         <NA>
-#> 70  Secondary       Middle
-#> 71    Primary          Low
-#> 72  Secondary       Middle
-#> 73    Primary          Low
-#> 74  Secondary    Upper low
-#> 75    Primary         <NA>
-#> 76  Secondary       Middle
-#> 77    Primary         <NA>
-#> 78  Secondary Lower middle
-#> 79    Primary          Low
-#> 80  Secondary       Middle
-#> 81    Primary          Low
-#> 82  Secondary       Middle
-#> 83    Primary          Low
-#> 84  Secondary       Middle
-#> 85    Primary Lower middle
-#> 86  Secondary       Middle
-#> 87    Primary          Low
-#> 88  Secondary       Middle
-#> 89    Primary          Low
-#> 90  Secondary       Middle
-#> 91    Primary          Low
-#> 92  Secondary       Middle
-#> 93    Primary          Low
-#> 94  Secondary       Middle
-#> 95    Primary          Low
-#> 96  Secondary       Middle
-#> 97    Primary          Low
-#> 98  Secondary       Middle
-#> 99    Primary          Low
-#> 100 Secondary       Middle
+#> 68  Secondary   Upper high
+#> 69    Primary Lower middle
+#> 70  Secondary   Upper high
+#> 71    Primary Upper middle
+#> 72  Secondary   Upper high
+#> 73    Primary Upper middle
+#> 74  Secondary   Lower high
+#> 75    Primary Lower middle
+#> 76  Secondary   Upper high
+#> 77    Primary          Low
+#> 78  Secondary         High
+#> 79    Primary Upper middle
+#> 80  Secondary   Upper high
+#> 81    Primary Upper middle
+#> 82  Secondary   Upper high
+#> 83    Primary Upper middle
+#> 84  Secondary   Upper high
+#> 85    Primary         High
+#> 86  Secondary   Upper high
+#> 87    Primary Upper middle
+#> 88  Secondary   Upper high
+#> 89    Primary Upper middle
+#> 90  Secondary   Upper high
+#> 91    Primary Upper middle
+#> 92  Secondary   Upper high
+#> 93    Primary Upper middle
+#> 94  Secondary   Upper high
+#> 95    Primary Upper middle
+#> 96  Secondary   Upper high
+#> 97    Primary Upper middle
+#> 98  Secondary   Upper high
+#> 99    Primary Upper middle
+#> 100 Secondary   Upper high
 #> 101   Primary         <NA>
-#> 102 Secondary       Middle
+#> 102 Secondary   Upper high
 #> 103   Primary         <NA>
-#> 104 Secondary       Middle
-#> 105   Primary          Low
-#> 106 Secondary       Middle
+#> 104 Secondary   Upper high
+#> 105   Primary Upper middle
+#> 106 Secondary   Upper high
 #> 107   Primary         <NA>
-#> 108 Secondary       Middle
+#> 108 Secondary   Upper high
 #> 109   Primary         <NA>
-#> 110 Secondary       Middle
+#> 110 Secondary   Upper high
 #> 111   Primary         <NA>
-#> 112 Secondary       Middle
+#> 112 Secondary   Upper high
 #> 113   Primary         <NA>
-#> 114 Secondary       Middle
-#> 115   Primary       Middle
-#> 116 Secondary       Middle
-#> 117   Primary          Low
-#> 118 Secondary       Middle
+#> 114 Secondary   Upper high
+#> 115   Primary   Upper high
+#> 116 Secondary   Upper high
+#> 117   Primary Upper middle
+#> 118 Secondary   Upper high
 #> 119   Primary         <NA>
-#> 120 Secondary       Middle
+#> 120 Secondary   Upper high
 #> 121   Primary         <NA>
-#> 122 Secondary       Middle
+#> 122 Secondary   Upper high
 #> 123   Primary         <NA>
-#> 124 Secondary       Middle
+#> 124 Secondary   Upper high
 #> 125   Primary         <NA>
-#> 126 Secondary       Middle
+#> 126 Secondary   Upper high
 #> 127   Primary         <NA>
-#> 128 Secondary       Middle
+#> 128 Secondary   Upper high
 #> 129   Primary         <NA>
-#> 130 Secondary       Middle
-#> 131   Primary          Low
-#> 132 Secondary Lower middle
+#> 130 Secondary   Upper high
+#> 131   Primary Upper middle
+#> 132 Secondary         High
 #> 133   Primary         <NA>
-#> 134 Secondary       Middle
-#> 135   Primary    Upper low
-#> 136 Secondary       Middle
-#> 137   Primary          Low
-#> 138 Secondary Lower middle
-#> 139   Primary          Low
-#> 140 Secondary       Middle
-#> 141   Primary          Low
-#> 142 Secondary       Middle
-#> 143   Primary          Low
-#> 144 Secondary       Middle
-#> 145   Primary          Low
-#> 146 Secondary       Middle
-#> 147   Primary          Low
-#> 148 Secondary       Middle
+#> 134 Secondary   Upper high
+#> 135   Primary   Lower high
+#> 136 Secondary   Upper high
+#> 137   Primary Upper middle
+#> 138 Secondary         High
+#> 139   Primary Upper middle
+#> 140 Secondary   Upper high
+#> 141   Primary Upper middle
+#> 142 Secondary   Upper high
+#> 143   Primary Upper middle
+#> 144 Secondary   Upper high
+#> 145   Primary Upper middle
+#> 146 Secondary   Upper high
+#> 147   Primary Upper middle
+#> 148 Secondary   Upper high
 #> 149   Primary         <NA>
-#> 150 Secondary       Middle
+#> 150 Secondary   Upper high
 #> 151   Primary         <NA>
-#> 152 Secondary       Middle
+#> 152 Secondary   Upper high
 #> 153   Primary         <NA>
-#> 154 Secondary       Middle
+#> 154 Secondary   Upper high
 #> 155   Primary         <NA>
-#> 156 Secondary       Middle
-#> 157   Primary    Upper low
-#> 158 Secondary       Middle
+#> 156 Secondary   Upper high
+#> 157   Primary   Lower high
+#> 158 Secondary   Upper high
 #> 159   Primary         <NA>
-#> 160 Secondary Lower middle
+#> 160 Secondary         High
 #> 161   Primary         <NA>
-#> 162 Secondary       Middle
+#> 162 Secondary   Upper high
 #> 163   Primary         <NA>
-#> 164 Secondary       Middle
+#> 164 Secondary   Upper high
 #> 165   Primary         <NA>
-#> 166 Secondary       Middle
+#> 166 Secondary   Upper high
 #> 167   Primary         <NA>
-#> 168 Secondary       Middle
-#> 169   Primary          Low
-#> 170 Secondary       Middle
-#> 171   Primary          Low
-#> 172 Secondary       Middle
-#> 173   Primary          Low
-#> 174 Secondary Lower middle
-#> 175   Primary          Low
-#> 176 Secondary       Middle
-#> 177   Primary          Low
-#> 178 Secondary       Middle
-#> 179   Primary          Low
-#> 180 Secondary       Middle
-#> 181   Primary          Low
-#> 182 Secondary       Middle
-#> 183   Primary          Low
-#> 184 Secondary       Middle
-#> 185   Primary          Low
-#> 186 Secondary       Middle
-#> 187   Primary          Low
-#> 188 Secondary       Middle
-#> 189   Primary          Low
-#> 190 Secondary       Middle
-#> 191   Primary          Low
-#> 192 Secondary       Middle
-#> 193   Primary          Low
-#> 194 Secondary Lower middle
-#> 195   Primary          Low
-#> 196 Secondary       Middle
-#> 197   Primary          Low
-#> 198 Secondary       Middle
+#> 168 Secondary   Upper high
+#> 169   Primary Upper middle
+#> 170 Secondary   Upper high
+#> 171   Primary Upper middle
+#> 172 Secondary   Upper high
+#> 173   Primary Upper middle
+#> 174 Secondary         High
+#> 175   Primary Upper middle
+#> 176 Secondary   Upper high
+#> 177   Primary Upper middle
+#> 178 Secondary   Upper high
+#> 179   Primary Upper middle
+#> 180 Secondary   Upper high
+#> 181   Primary Upper middle
+#> 182 Secondary   Upper high
+#> 183   Primary Upper middle
+#> 184 Secondary   Upper high
+#> 185   Primary Upper middle
+#> 186 Secondary   Upper high
+#> 187   Primary Upper middle
+#> 188 Secondary   Upper high
+#> 189   Primary Upper middle
+#> 190 Secondary   Upper high
+#> 191   Primary Upper middle
+#> 192 Secondary   Upper high
+#> 193   Primary Upper middle
+#> 194 Secondary         High
+#> 195   Primary Upper middle
+#> 196 Secondary   Upper high
+#> 197   Primary Upper middle
+#> 198 Secondary   Upper high
 #> 199   Primary         <NA>
-#> 200 Secondary       Middle
+#> 200 Secondary   Upper high
 #> 201   Primary         <NA>
-#> 202 Secondary       Middle
-#> 203   Primary          Low
-#> 204 Secondary       Middle
+#> 202 Secondary   Upper high
+#> 203   Primary Upper middle
+#> 204 Secondary   Upper high
 #> 205   Primary         <NA>
-#> 206 Secondary       Middle
+#> 206 Secondary   Upper high
 #> 207   Primary         <NA>
-#> 208 Secondary       Middle
-#> 209   Primary          Low
-#> 210 Secondary       Middle
+#> 208 Secondary   Upper high
+#> 209   Primary Upper middle
+#> 210 Secondary   Upper high
 #> 211   Primary         <NA>
-#> 212 Secondary Lower middle
-#> 213   Primary          Low
-#> 214 Secondary       Middle
-#> 215   Primary          Low
-#> 216 Secondary       Middle
-#> 217   Primary          Low
-#> 218 Secondary       Middle
+#> 212 Secondary         High
+#> 213   Primary Upper middle
+#> 214 Secondary   Upper high
+#> 215   Primary Upper middle
+#> 216 Secondary   Upper high
+#> 217   Primary Upper middle
+#> 218 Secondary   Upper high
 #> 219   Primary         <NA>
-#> 220 Secondary       Middle
+#> 220 Secondary   Upper high
 #> 221   Primary         <NA>
-#> 222 Secondary Lower middle
-#> 223   Primary          Low
-#> 224 Secondary       Middle
-#> 225   Primary          Low
-#> 226 Secondary       Middle
-#> 227   Primary          Low
-#> 228 Secondary       Middle
-#> 229   Primary          Low
-#> 230 Secondary       Middle
-#> 231   Primary          Low
-#> 232 Secondary       Middle
-#> 233   Primary          Low
-#> 234 Secondary       Middle
-#> 235   Primary          Low
-#> 236 Secondary Lower middle
-#> 237   Primary          Low
-#> 238 Secondary       Middle
+#> 222 Secondary         High
+#> 223   Primary Upper middle
+#> 224 Secondary   Upper high
+#> 225   Primary Upper middle
+#> 226 Secondary   Upper high
+#> 227   Primary Upper middle
+#> 228 Secondary   Upper high
+#> 229   Primary Upper middle
+#> 230 Secondary   Upper high
+#> 231   Primary Upper middle
+#> 232 Secondary   Upper high
+#> 233   Primary Upper middle
+#> 234 Secondary   Upper high
+#> 235   Primary Upper middle
+#> 236 Secondary         High
+#> 237   Primary Upper middle
+#> 238 Secondary   Upper high
 #> 239   Primary         <NA>
-#> 240 Secondary       Middle
-#> 241   Primary          Low
-#> 242 Secondary       Middle
-#> 243   Primary         <NA>
-#> 244 Secondary       Middle
-#> 245   Primary         <NA>
-#> 246 Secondary Lower middle
-#> 247   Primary          Low
-#> 248 Secondary       Middle
-#> 249   Primary          Low
-#> 250 Secondary       Middle
-#> 251   Primary       Middle
-#> 252 Secondary       Middle
+#> 240 Secondary   Upper high
+#> 241   Primary Upper middle
+#> 242 Secondary   Upper high
+#> 243   Primary Lower middle
+#> 244 Secondary   Upper high
+#> 245   Primary    Upper low
+#> 246 Secondary         High
+#> 247   Primary Upper middle
+#> 248 Secondary   Upper high
+#> 249   Primary Upper middle
+#> 250 Secondary   Upper high
+#> 251   Primary   Upper high
+#> 252 Secondary   Upper high
 #> 253   Primary         <NA>
-#> 254 Secondary Lower middle
-#> 255   Primary          Low
-#> 256 Secondary       Middle
-#> 257   Primary          Low
-#> 258 Secondary       Middle
-#> 259   Primary    Upper low
-#> 260 Secondary       Middle
-#> 261   Primary         <NA>
-#> 262 Secondary       Middle
-#> 263   Primary Lower middle
-#> 264 Secondary Lower middle
+#> 254 Secondary         High
+#> 255   Primary Upper middle
+#> 256 Secondary   Upper high
+#> 257   Primary Upper middle
+#> 258 Secondary   Upper high
+#> 259   Primary   Lower high
+#> 260 Secondary   Upper high
+#> 261   Primary          Low
+#> 262 Secondary   Upper high
+#> 263   Primary         High
+#> 264 Secondary         High
 #> 265   Primary         <NA>
-#> 266 Secondary       Middle
-#> 267   Primary          Low
-#> 268 Secondary       Middle
-#> 269   Primary          Low
-#> 270 Secondary       Middle
-#> 271   Primary          Low
-#> 272 Secondary       Middle
-#> 273   Primary          Low
-#> 274 Secondary       Middle
-#> 275   Primary         <NA>
-#> 276 Secondary       Middle
-#> 277   Primary       Lowest
-#> 278 Secondary       Middle
-#> 279   Primary    Upper low
-#> 280 Secondary       Middle
-#> 281   Primary         <NA>
-#> 282 Secondary Lower middle
-#> 283   Primary    Upper low
-#> 284 Secondary    Upper low
-#> 285   Primary          Low
-#> 286 Secondary       Middle
-#> 287   Primary          Low
-#> 288 Secondary       Middle
-#> 289   Primary          Low
-#> 290 Secondary       Middle
-#> 291   Primary          Low
-#> 292 Secondary       Middle
-#> 293   Primary          Low
-#> 294 Secondary       Middle
-#> 295   Primary       Lowest
-#> 296 Secondary Lower middle
-#> 297   Primary Lower middle
-#> 298 Secondary Lower middle
-#> 299   Primary          Low
-#> 300 Secondary       Middle
-#> 301   Primary Lower middle
-#> 302 Secondary Lower middle
+#> 266 Secondary   Upper high
+#> 267   Primary Upper middle
+#> 268 Secondary   Upper high
+#> 269   Primary Upper middle
+#> 270 Secondary   Upper high
+#> 271   Primary Upper middle
+#> 272 Secondary   Upper high
+#> 273   Primary Upper middle
+#> 274 Secondary   Upper high
+#> 275   Primary Lower middle
+#> 276 Secondary   Upper high
+#> 277   Primary       Middle
+#> 278 Secondary   Upper high
+#> 279   Primary   Lower high
+#> 280 Secondary   Upper high
+#> 281   Primary Lower middle
+#> 282 Secondary         High
+#> 283   Primary   Lower high
+#> 284 Secondary   Lower high
+#> 285   Primary Upper middle
+#> 286 Secondary   Upper high
+#> 287   Primary Upper middle
+#> 288 Secondary   Upper high
+#> 289   Primary Upper middle
+#> 290 Secondary   Upper high
+#> 291   Primary Upper middle
+#> 292 Secondary   Upper high
+#> 293   Primary Upper middle
+#> 294 Secondary   Upper high
+#> 295   Primary       Middle
+#> 296 Secondary         High
+#> 297   Primary         High
+#> 298 Secondary         High
+#> 299   Primary Upper middle
+#> 300 Secondary   Upper high
+#> 301   Primary         High
+#> 302 Secondary         High
 
 Likerts <- c("Low", "Upper low", "Lower middle", "Middle",
              "Upper middle", "Lower high", "High")
 
 likert_construction(demosam, Likerts = Likerts, df1 = "many")
 #>          name        Score
-#> 1     Primary    Upper low
-#> 2   Secondary Upper middle
-#> 3     Primary    Upper low
-#> 4   Secondary Upper middle
-#> 5     Primary    Upper low
-#> 6   Secondary Upper middle
-#> 7     Primary    Upper low
-#> 8   Secondary Upper middle
-#> 9     Primary          Low
-#> 10  Secondary Lower middle
-#> 11    Primary         <NA>
-#> 12  Secondary Upper middle
-#> 13    Primary         <NA>
-#> 14  Secondary Upper middle
-#> 15    Primary       Middle
-#> 16  Secondary Upper middle
-#> 17    Primary    Upper low
-#> 18  Secondary Upper middle
-#> 19    Primary    Upper low
-#> 20  Secondary Upper middle
-#> 21    Primary    Upper low
-#> 22  Secondary Upper middle
-#> 23    Primary    Upper low
-#> 24  Secondary Upper middle
-#> 25    Primary         <NA>
-#> 26  Secondary Upper middle
-#> 27    Primary    Upper low
-#> 28  Secondary Upper middle
+#> 1     Primary       Middle
+#> 2   Secondary         High
+#> 3     Primary       Middle
+#> 4   Secondary         High
+#> 5     Primary       Middle
+#> 6   Secondary         High
+#> 7     Primary       Middle
+#> 8   Secondary         High
+#> 9     Primary Lower middle
+#> 10  Secondary Upper middle
+#> 11    Primary    Upper low
+#> 12  Secondary         High
+#> 13    Primary          Low
+#> 14  Secondary         High
+#> 15    Primary   Lower high
+#> 16  Secondary         High
+#> 17    Primary       Middle
+#> 18  Secondary         High
+#> 19    Primary       Middle
+#> 20  Secondary         High
+#> 21    Primary       Middle
+#> 22  Secondary         High
+#> 23    Primary       Middle
+#> 24  Secondary         High
+#> 25    Primary    Upper low
+#> 26  Secondary         High
+#> 27    Primary       Middle
+#> 28  Secondary         High
 #> 29    Primary         <NA>
-#> 30  Secondary Upper middle
-#> 31    Primary    Upper low
-#> 32  Secondary Upper middle
-#> 33    Primary    Upper low
-#> 34  Secondary Upper middle
-#> 35    Primary       Middle
-#> 36  Secondary Upper middle
-#> 37    Primary    Upper low
-#> 38  Secondary Upper middle
-#> 39    Primary    Upper low
-#> 40  Secondary Upper middle
+#> 30  Secondary         High
+#> 31    Primary       Middle
+#> 32  Secondary         High
+#> 33    Primary       Middle
+#> 34  Secondary         High
+#> 35    Primary   Lower high
+#> 36  Secondary         High
+#> 37    Primary       Middle
+#> 38  Secondary         High
+#> 39    Primary       Middle
+#> 40  Secondary         High
 #> 41    Primary         <NA>
-#> 42  Secondary Upper middle
-#> 43    Primary    Upper low
-#> 44  Secondary Upper middle
+#> 42  Secondary         High
+#> 43    Primary       Middle
+#> 44  Secondary         High
 #> 45    Primary         <NA>
-#> 46  Secondary Upper middle
+#> 46  Secondary         High
 #> 47    Primary         <NA>
-#> 48  Secondary Upper middle
-#> 49    Primary    Upper low
-#> 50  Secondary Upper middle
+#> 48  Secondary         High
+#> 49    Primary       Middle
+#> 50  Secondary         High
 #> 51    Primary         <NA>
-#> 52  Secondary Upper middle
-#> 53    Primary    Upper low
-#> 54  Secondary Upper middle
-#> 55    Primary       Middle
-#> 56  Secondary Upper middle
-#> 57    Primary    Upper low
-#> 58  Secondary Upper middle
+#> 52  Secondary         High
+#> 53    Primary       Middle
+#> 54  Secondary         High
+#> 55    Primary   Lower high
+#> 56  Secondary         High
+#> 57    Primary       Middle
+#> 58  Secondary         High
 #> 59    Primary         <NA>
-#> 60  Secondary Upper middle
+#> 60  Secondary         High
 #> 61    Primary         <NA>
-#> 62  Secondary       Middle
-#> 63    Primary    Upper low
-#> 64  Secondary Upper middle
+#> 62  Secondary   Lower high
+#> 63    Primary       Middle
+#> 64  Secondary         High
 #> 65    Primary         <NA>
-#> 66  Secondary Upper middle
+#> 66  Secondary         High
 #> 67    Primary         <NA>
-#> 68  Secondary Upper middle
-#> 69    Primary         <NA>
-#> 70  Secondary Upper middle
-#> 71    Primary    Upper low
-#> 72  Secondary Upper middle
-#> 73    Primary    Upper low
-#> 74  Secondary Lower middle
-#> 75    Primary         <NA>
-#> 76  Secondary Upper middle
+#> 68  Secondary         High
+#> 69    Primary    Upper low
+#> 70  Secondary         High
+#> 71    Primary       Middle
+#> 72  Secondary         High
+#> 73    Primary       Middle
+#> 74  Secondary Upper middle
+#> 75    Primary    Upper low
+#> 76  Secondary         High
 #> 77    Primary         <NA>
-#> 78  Secondary       Middle
-#> 79    Primary    Upper low
-#> 80  Secondary Upper middle
-#> 81    Primary    Upper low
-#> 82  Secondary Upper middle
-#> 83    Primary    Upper low
-#> 84  Secondary Upper middle
-#> 85    Primary       Middle
-#> 86  Secondary Upper middle
-#> 87    Primary    Upper low
-#> 88  Secondary Upper middle
-#> 89    Primary    Upper low
-#> 90  Secondary Upper middle
-#> 91    Primary    Upper low
-#> 92  Secondary Upper middle
-#> 93    Primary    Upper low
-#> 94  Secondary Upper middle
-#> 95    Primary    Upper low
-#> 96  Secondary Upper middle
-#> 97    Primary    Upper low
-#> 98  Secondary Upper middle
-#> 99    Primary    Upper low
-#> 100 Secondary Upper middle
+#> 78  Secondary   Lower high
+#> 79    Primary       Middle
+#> 80  Secondary         High
+#> 81    Primary       Middle
+#> 82  Secondary         High
+#> 83    Primary       Middle
+#> 84  Secondary         High
+#> 85    Primary   Lower high
+#> 86  Secondary         High
+#> 87    Primary       Middle
+#> 88  Secondary         High
+#> 89    Primary       Middle
+#> 90  Secondary         High
+#> 91    Primary       Middle
+#> 92  Secondary         High
+#> 93    Primary       Middle
+#> 94  Secondary         High
+#> 95    Primary       Middle
+#> 96  Secondary         High
+#> 97    Primary       Middle
+#> 98  Secondary         High
+#> 99    Primary       Middle
+#> 100 Secondary         High
 #> 101   Primary         <NA>
-#> 102 Secondary Upper middle
+#> 102 Secondary         High
 #> 103   Primary         <NA>
-#> 104 Secondary Upper middle
-#> 105   Primary    Upper low
-#> 106 Secondary Upper middle
+#> 104 Secondary         High
+#> 105   Primary       Middle
+#> 106 Secondary         High
 #> 107   Primary         <NA>
-#> 108 Secondary Upper middle
+#> 108 Secondary         High
 #> 109   Primary         <NA>
-#> 110 Secondary Upper middle
+#> 110 Secondary         High
 #> 111   Primary         <NA>
-#> 112 Secondary Upper middle
+#> 112 Secondary         High
 #> 113   Primary         <NA>
-#> 114 Secondary Upper middle
-#> 115   Primary Upper middle
-#> 116 Secondary Upper middle
-#> 117   Primary    Upper low
-#> 118 Secondary Upper middle
+#> 114 Secondary         High
+#> 115   Primary         High
+#> 116 Secondary         High
+#> 117   Primary       Middle
+#> 118 Secondary         High
 #> 119   Primary         <NA>
-#> 120 Secondary Upper middle
+#> 120 Secondary         High
 #> 121   Primary         <NA>
-#> 122 Secondary Upper middle
+#> 122 Secondary         High
 #> 123   Primary         <NA>
-#> 124 Secondary Upper middle
+#> 124 Secondary         High
 #> 125   Primary         <NA>
-#> 126 Secondary Upper middle
+#> 126 Secondary         High
 #> 127   Primary         <NA>
-#> 128 Secondary Upper middle
+#> 128 Secondary         High
 #> 129   Primary         <NA>
-#> 130 Secondary Upper middle
-#> 131   Primary    Upper low
-#> 132 Secondary       Middle
+#> 130 Secondary         High
+#> 131   Primary       Middle
+#> 132 Secondary   Lower high
 #> 133   Primary         <NA>
-#> 134 Secondary Upper middle
-#> 135   Primary Lower middle
-#> 136 Secondary Upper middle
-#> 137   Primary    Upper low
-#> 138 Secondary       Middle
-#> 139   Primary    Upper low
-#> 140 Secondary Upper middle
-#> 141   Primary    Upper low
-#> 142 Secondary Upper middle
-#> 143   Primary    Upper low
-#> 144 Secondary Upper middle
-#> 145   Primary    Upper low
-#> 146 Secondary Upper middle
-#> 147   Primary    Upper low
-#> 148 Secondary Upper middle
+#> 134 Secondary         High
+#> 135   Primary Upper middle
+#> 136 Secondary         High
+#> 137   Primary       Middle
+#> 138 Secondary   Lower high
+#> 139   Primary       Middle
+#> 140 Secondary         High
+#> 141   Primary       Middle
+#> 142 Secondary         High
+#> 143   Primary       Middle
+#> 144 Secondary         High
+#> 145   Primary       Middle
+#> 146 Secondary         High
+#> 147   Primary       Middle
+#> 148 Secondary         High
 #> 149   Primary         <NA>
-#> 150 Secondary Upper middle
+#> 150 Secondary         High
 #> 151   Primary         <NA>
-#> 152 Secondary Upper middle
+#> 152 Secondary         High
 #> 153   Primary         <NA>
-#> 154 Secondary Upper middle
+#> 154 Secondary         High
 #> 155   Primary         <NA>
-#> 156 Secondary Upper middle
-#> 157   Primary Lower middle
-#> 158 Secondary Upper middle
+#> 156 Secondary         High
+#> 157   Primary Upper middle
+#> 158 Secondary         High
 #> 159   Primary         <NA>
-#> 160 Secondary       Middle
+#> 160 Secondary   Lower high
 #> 161   Primary         <NA>
-#> 162 Secondary Upper middle
+#> 162 Secondary         High
 #> 163   Primary         <NA>
-#> 164 Secondary Upper middle
+#> 164 Secondary         High
 #> 165   Primary         <NA>
-#> 166 Secondary Upper middle
+#> 166 Secondary         High
 #> 167   Primary         <NA>
-#> 168 Secondary Upper middle
-#> 169   Primary    Upper low
-#> 170 Secondary Upper middle
-#> 171   Primary    Upper low
-#> 172 Secondary Upper middle
-#> 173   Primary    Upper low
-#> 174 Secondary       Middle
-#> 175   Primary    Upper low
-#> 176 Secondary Upper middle
-#> 177   Primary    Upper low
-#> 178 Secondary Upper middle
-#> 179   Primary    Upper low
-#> 180 Secondary Upper middle
-#> 181   Primary    Upper low
-#> 182 Secondary Upper middle
-#> 183   Primary    Upper low
-#> 184 Secondary Upper middle
-#> 185   Primary    Upper low
-#> 186 Secondary Upper middle
-#> 187   Primary    Upper low
-#> 188 Secondary Upper middle
-#> 189   Primary    Upper low
-#> 190 Secondary Upper middle
-#> 191   Primary    Upper low
-#> 192 Secondary Upper middle
-#> 193   Primary    Upper low
-#> 194 Secondary       Middle
-#> 195   Primary    Upper low
-#> 196 Secondary Upper middle
-#> 197   Primary    Upper low
-#> 198 Secondary Upper middle
+#> 168 Secondary         High
+#> 169   Primary       Middle
+#> 170 Secondary         High
+#> 171   Primary       Middle
+#> 172 Secondary         High
+#> 173   Primary       Middle
+#> 174 Secondary   Lower high
+#> 175   Primary       Middle
+#> 176 Secondary         High
+#> 177   Primary       Middle
+#> 178 Secondary         High
+#> 179   Primary       Middle
+#> 180 Secondary         High
+#> 181   Primary       Middle
+#> 182 Secondary         High
+#> 183   Primary       Middle
+#> 184 Secondary         High
+#> 185   Primary       Middle
+#> 186 Secondary         High
+#> 187   Primary       Middle
+#> 188 Secondary         High
+#> 189   Primary       Middle
+#> 190 Secondary         High
+#> 191   Primary       Middle
+#> 192 Secondary         High
+#> 193   Primary       Middle
+#> 194 Secondary   Lower high
+#> 195   Primary       Middle
+#> 196 Secondary         High
+#> 197   Primary       Middle
+#> 198 Secondary         High
 #> 199   Primary         <NA>
-#> 200 Secondary Upper middle
+#> 200 Secondary         High
 #> 201   Primary         <NA>
-#> 202 Secondary Upper middle
-#> 203   Primary    Upper low
-#> 204 Secondary Upper middle
+#> 202 Secondary         High
+#> 203   Primary       Middle
+#> 204 Secondary         High
 #> 205   Primary         <NA>
-#> 206 Secondary Upper middle
+#> 206 Secondary         High
 #> 207   Primary         <NA>
-#> 208 Secondary Upper middle
-#> 209   Primary    Upper low
-#> 210 Secondary Upper middle
+#> 208 Secondary         High
+#> 209   Primary       Middle
+#> 210 Secondary         High
 #> 211   Primary         <NA>
-#> 212 Secondary       Middle
-#> 213   Primary    Upper low
-#> 214 Secondary Upper middle
-#> 215   Primary    Upper low
-#> 216 Secondary Upper middle
-#> 217   Primary    Upper low
-#> 218 Secondary Upper middle
+#> 212 Secondary   Lower high
+#> 213   Primary       Middle
+#> 214 Secondary         High
+#> 215   Primary       Middle
+#> 216 Secondary         High
+#> 217   Primary       Middle
+#> 218 Secondary         High
 #> 219   Primary         <NA>
-#> 220 Secondary Upper middle
+#> 220 Secondary         High
 #> 221   Primary         <NA>
-#> 222 Secondary       Middle
-#> 223   Primary    Upper low
-#> 224 Secondary Upper middle
-#> 225   Primary    Upper low
-#> 226 Secondary Upper middle
-#> 227   Primary    Upper low
-#> 228 Secondary Upper middle
-#> 229   Primary    Upper low
-#> 230 Secondary Upper middle
-#> 231   Primary    Upper low
-#> 232 Secondary Upper middle
-#> 233   Primary    Upper low
-#> 234 Secondary Upper middle
-#> 235   Primary    Upper low
-#> 236 Secondary       Middle
-#> 237   Primary    Upper low
-#> 238 Secondary Upper middle
+#> 222 Secondary   Lower high
+#> 223   Primary       Middle
+#> 224 Secondary         High
+#> 225   Primary       Middle
+#> 226 Secondary         High
+#> 227   Primary       Middle
+#> 228 Secondary         High
+#> 229   Primary       Middle
+#> 230 Secondary         High
+#> 231   Primary       Middle
+#> 232 Secondary         High
+#> 233   Primary       Middle
+#> 234 Secondary         High
+#> 235   Primary       Middle
+#> 236 Secondary   Lower high
+#> 237   Primary       Middle
+#> 238 Secondary         High
 #> 239   Primary         <NA>
-#> 240 Secondary Upper middle
-#> 241   Primary    Upper low
-#> 242 Secondary Upper middle
-#> 243   Primary         <NA>
-#> 244 Secondary Upper middle
-#> 245   Primary         <NA>
-#> 246 Secondary       Middle
-#> 247   Primary    Upper low
-#> 248 Secondary Upper middle
-#> 249   Primary    Upper low
-#> 250 Secondary Upper middle
-#> 251   Primary Upper middle
-#> 252 Secondary Upper middle
+#> 240 Secondary         High
+#> 241   Primary       Middle
+#> 242 Secondary         High
+#> 243   Primary    Upper low
+#> 244 Secondary         High
+#> 245   Primary          Low
+#> 246 Secondary   Lower high
+#> 247   Primary       Middle
+#> 248 Secondary         High
+#> 249   Primary       Middle
+#> 250 Secondary         High
+#> 251   Primary         High
+#> 252 Secondary         High
 #> 253   Primary         <NA>
-#> 254 Secondary       Middle
-#> 255   Primary    Upper low
-#> 256 Secondary Upper middle
-#> 257   Primary    Upper low
-#> 258 Secondary Upper middle
-#> 259   Primary Lower middle
-#> 260 Secondary Upper middle
+#> 254 Secondary   Lower high
+#> 255   Primary       Middle
+#> 256 Secondary         High
+#> 257   Primary       Middle
+#> 258 Secondary         High
+#> 259   Primary Upper middle
+#> 260 Secondary         High
 #> 261   Primary         <NA>
-#> 262 Secondary Upper middle
-#> 263   Primary       Middle
-#> 264 Secondary       Middle
+#> 262 Secondary         High
+#> 263   Primary   Lower high
+#> 264 Secondary   Lower high
 #> 265   Primary         <NA>
-#> 266 Secondary Upper middle
-#> 267   Primary    Upper low
-#> 268 Secondary Upper middle
-#> 269   Primary    Upper low
-#> 270 Secondary Upper middle
-#> 271   Primary    Upper low
-#> 272 Secondary Upper middle
-#> 273   Primary    Upper low
-#> 274 Secondary Upper middle
-#> 275   Primary         <NA>
-#> 276 Secondary Upper middle
-#> 277   Primary          Low
-#> 278 Secondary Upper middle
-#> 279   Primary Lower middle
-#> 280 Secondary Upper middle
-#> 281   Primary         <NA>
-#> 282 Secondary       Middle
-#> 283   Primary Lower middle
-#> 284 Secondary Lower middle
-#> 285   Primary    Upper low
-#> 286 Secondary Upper middle
-#> 287   Primary    Upper low
-#> 288 Secondary Upper middle
-#> 289   Primary    Upper low
-#> 290 Secondary Upper middle
-#> 291   Primary    Upper low
-#> 292 Secondary Upper middle
-#> 293   Primary    Upper low
-#> 294 Secondary Upper middle
-#> 295   Primary          Low
-#> 296 Secondary       Middle
-#> 297   Primary       Middle
-#> 298 Secondary       Middle
-#> 299   Primary    Upper low
-#> 300 Secondary Upper middle
-#> 301   Primary       Middle
-#> 302 Secondary       Middle
+#> 266 Secondary         High
+#> 267   Primary       Middle
+#> 268 Secondary         High
+#> 269   Primary       Middle
+#> 270 Secondary         High
+#> 271   Primary       Middle
+#> 272 Secondary         High
+#> 273   Primary       Middle
+#> 274 Secondary         High
+#> 275   Primary    Upper low
+#> 276 Secondary         High
+#> 277   Primary Lower middle
+#> 278 Secondary         High
+#> 279   Primary Upper middle
+#> 280 Secondary         High
+#> 281   Primary    Upper low
+#> 282 Secondary   Lower high
+#> 283   Primary Upper middle
+#> 284 Secondary Upper middle
+#> 285   Primary       Middle
+#> 286 Secondary         High
+#> 287   Primary       Middle
+#> 288 Secondary         High
+#> 289   Primary       Middle
+#> 290 Secondary         High
+#> 291   Primary       Middle
+#> 292 Secondary         High
+#> 293   Primary       Middle
+#> 294 Secondary         High
+#> 295   Primary Lower middle
+#> 296 Secondary   Lower high
+#> 297   Primary   Lower high
+#> 298 Secondary   Lower high
+#> 299   Primary       Middle
+#> 300 Secondary         High
+#> 301   Primary   Lower high
+#> 302 Secondary   Lower high
 
 Likerts <- c("Low", "Middle", "Upper middle", "Lower high", "High")
 
